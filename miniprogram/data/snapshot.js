@@ -1,11 +1,11 @@
 /* 自动生成，勿手改：node scripts/snapshot.js */
 module.exports = {
-  "generatedAt": 1795953366726,
-  "date": "2026-11-29",
+  "generatedAt": 1796026917724,
+  "date": "2026-11-30",
   "source": "official-snapshot",
-  "historyDays": 43,
+  "historyDays": 44,
   "hasPrevDay": true,
-  "prevDate": "2026-11-28",
+  "prevDate": "2026-11-29",
   "languages": [
     {
       "name": "全部",
@@ -84,9 +84,9 @@ module.exports = {
         "descEn": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 27853,
-        "forks": 2895,
-        "hot": 1219,
+        "stars": 29103,
+        "forks": 2971,
+        "hot": 1221,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
@@ -121,13 +121,14 @@ module.exports = {
           23814,
           25354,
           26657,
-          27853
+          27853,
+          29103
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 13,
+        "trendRealPoints": 14,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -140,9 +141,9 @@ module.exports = {
         "descEn": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "stars": 329446,
-        "forks": 29336,
-        "hot": 825,
+        "stars": 330170,
+        "forks": 29424,
+        "hot": 826,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/45416?s=40&amp;v=4",
@@ -189,13 +190,14 @@ module.exports = {
           327059,
           327914,
           328656,
-          329446
+          329446,
+          330170
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 25,
+        "trendRealPoints": 26,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -208,9 +210,9 @@ module.exports = {
         "descEn": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 67839,
-        "forks": 6282,
-        "hot": 617,
+        "stars": 68442,
+        "forks": 6364,
+        "hot": 622,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/43330997?s=40&amp;v=4",
@@ -248,13 +250,14 @@ module.exports = {
           66056,
           66696,
           67220,
-          67839
+          67839,
+          68442
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 21,
+        "trendRealPoints": 22,
         "hasZh": true,
         "zhSource": "manual"
       },
@@ -267,9 +270,9 @@ module.exports = {
         "descEn": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 72741,
-        "forks": 9570,
-        "hot": 355,
+        "stars": 73264,
+        "forks": 9681,
+        "hot": 353,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/62287848?s=40&amp;v=4",
@@ -302,13 +305,14 @@ module.exports = {
           71410,
           72031,
           72399,
-          72741
+          72741,
+          73264
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 11,
+        "trendRealPoints": 12,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -321,9 +325,9 @@ module.exports = {
         "descEn": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 20265,
-        "forks": 2342,
-        "hot": 177,
+        "stars": 20477,
+        "forks": 2398,
+        "hot": 175,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4",
@@ -368,13 +372,14 @@ module.exports = {
           19671,
           19900,
           20098,
-          20265
+          20265,
+          20477
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 28,
+        "trendRealPoints": 29,
         "hasZh": true,
         "zhSource": "manual"
       },
@@ -387,9 +392,9 @@ module.exports = {
         "descEn": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 212600,
-        "forks": 11265,
-        "hot": 657,
+        "stars": 213232,
+        "forks": 11333,
+        "hot": 655,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/20311743?s=40&amp;v=4",
@@ -421,13 +426,14 @@ module.exports = {
           210545,
           211303,
           211969,
-          212600
+          212600,
+          213232
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 10,
+        "trendRealPoints": 11,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -440,9 +446,9 @@ module.exports = {
         "descEn": "The official NGINX Open Source repository.",
         "language": "C",
         "languageColor": "#555555",
-        "stars": 33809,
-        "forks": 8560,
-        "hot": 96,
+        "stars": 33924,
+        "forks": 8602,
+        "hot": 94,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/201187?s=40&amp;v=4",
@@ -474,13 +480,14 @@ module.exports = {
           33455,
           33594,
           33713,
-          33809
+          33809,
+          33924
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 10,
+        "trendRealPoints": 11,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -493,9 +500,9 @@ module.exports = {
         "descEn": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 13095,
-        "forks": 3895,
-        "hot": 100,
+        "stars": 13215,
+        "forks": 3939,
+        "hot": 101,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/2566854?s=40&amp;v=4",
@@ -529,13 +536,14 @@ module.exports = {
           12745,
           12887,
           12990,
-          13095
+          13095,
+          13215
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 12,
+        "trendRealPoints": 13,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -548,9 +556,9 @@ module.exports = {
         "descEn": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 75188,
-        "forks": 5137,
-        "hot": 532,
+        "stars": 75743,
+        "forks": 5219,
+        "hot": 530,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/50469282?s=40&amp;v=4",
@@ -581,13 +589,14 @@ module.exports = {
           73513,
           74211,
           74672,
-          75188
+          75188,
+          75743
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 14,
+        "trendRealPoints": 15,
         "hasZh": true,
         "zhSource": "manual"
       },
@@ -600,9 +609,9 @@ module.exports = {
         "descEn": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 77126,
-        "forks": 6910,
-        "hot": 556,
+        "stars": 77755,
+        "forks": 6985,
+        "hot": 552,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/455140?s=40&amp;v=4",
@@ -637,13 +646,14 @@ module.exports = {
           75458,
           76102,
           76579,
-          77126
+          77126,
+          77755
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 13,
+        "trendRealPoints": 14,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -656,9 +666,9 @@ module.exports = {
         "descEn": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 14053,
-        "forks": 1733,
-        "hot": 329,
+        "stars": 14541,
+        "forks": 1760,
+        "hot": 332,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/43076783?s=40&amp;v=4",
@@ -694,13 +704,14 @@ module.exports = {
           13147,
           13449,
           13724,
-          14053
+          14053,
+          14541
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 14,
+        "trendRealPoints": 15,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -713,16 +724,16 @@ module.exports = {
         "descEn": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "stars": 8912,
-        "forks": 721,
-        "hot": 717,
+        "stars": 9361,
+        "forks": 774,
+        "hot": 715,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/34001140?s=40&amp;v=4",
           "https://avatars.githubusercontent.com/u/47457359?s=40&amp;v=4",
           "https://avatars.githubusercontent.com/in/842251?s=40&amp;v=4",
-          "https://avatars.githubusercontent.com/u/17190925?s=40&amp;v=4",
-          "https://avatars.githubusercontent.com/u/14197992?s=40&amp;v=4"
+          "https://avatars.githubusercontent.com/u/14197992?s=40&amp;v=4",
+          "https://avatars.githubusercontent.com/u/17190925?s=40&amp;v=4"
         ],
         "topics": [],
         "license": "",
@@ -747,13 +758,14 @@ module.exports = {
           6779,
           7305,
           8190,
-          8912
+          8912,
+          9361
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 10,
+        "trendRealPoints": 11,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -766,9 +778,9 @@ module.exports = {
         "descEn": "The open-source agent for CI/CD reliability.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 16549,
-        "forks": 2246,
-        "hot": 308,
+        "stars": 16818,
+        "forks": 2284,
+        "hot": 309,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/33206282?s=40&amp;v=4",
@@ -800,13 +812,14 @@ module.exports = {
           15672,
           15989,
           16242,
-          16549
+          16549,
+          16818
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 10,
+        "trendRealPoints": 11,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -819,9 +832,9 @@ module.exports = {
         "descEn": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 80091,
-        "forks": 5952,
-        "hot": 461,
+        "stars": 80534,
+        "forks": 6014,
+        "hot": 458,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/25152247?s=40&amp;v=4",
@@ -853,13 +866,14 @@ module.exports = {
           78741,
           79192,
           79650,
-          80091
+          80091,
+          80534
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 10,
+        "trendRealPoints": 11,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -872,9 +886,9 @@ module.exports = {
         "descEn": "The only downloader you need. 下载器的集大成者。",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 20813,
-        "forks": 1383,
-        "hot": 609,
+        "stars": 21460,
+        "forks": 1461,
+        "hot": 614,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/87308195?s=40&amp;v=4",
@@ -905,13 +919,14 @@ module.exports = {
           18768,
           19569,
           20209,
-          20813
+          20813,
+          21460
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 10,
+        "trendRealPoints": 11,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -924,9 +939,9 @@ module.exports = {
         "descEn": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 18391,
-        "forks": 2624,
-        "hot": 559,
+        "stars": 18980,
+        "forks": 2716,
+        "hot": 557,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/78066887?s=40&amp;v=4",
@@ -958,13 +973,14 @@ module.exports = {
           16656,
           17351,
           17838,
-          18391
+          18391,
+          18980
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 10,
+        "trendRealPoints": 11,
         "hasZh": true,
         "zhSource": "auto"
       }
@@ -979,9 +995,9 @@ module.exports = {
         "descEn": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 15625,
-        "forks": 1491,
-        "hot": 1487,
+        "stars": 15756,
+        "forks": 1437,
+        "hot": 1370,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/7244317?s=40&amp;v=4",
@@ -1020,13 +1036,14 @@ module.exports = {
           15175,
           15350,
           15484,
-          15625
+          15625,
+          15756
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 17,
+        "trendRealPoints": 18,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1039,9 +1056,9 @@ module.exports = {
         "descEn": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 14053,
-        "forks": 1733,
-        "hot": 2587,
+        "stars": 14541,
+        "forks": 1760,
+        "hot": 2387,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/43076783?s=40&amp;v=4",
@@ -1077,13 +1094,14 @@ module.exports = {
           13147,
           13449,
           13724,
-          14053
+          14053,
+          14541
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 14,
+        "trendRealPoints": 15,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1096,9 +1114,9 @@ module.exports = {
         "descEn": "Keep your coding agent up to date with the latest web best practices",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 11689,
-        "forks": 856,
-        "hot": 1866,
+        "stars": 11836,
+        "forks": 808,
+        "hot": 1662,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/39191?s=40&amp;v=4",
@@ -1139,13 +1157,14 @@ module.exports = {
           11169,
           11363,
           11541,
-          11689
+          11689,
+          11836
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 19,
+        "trendRealPoints": 20,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1158,9 +1177,9 @@ module.exports = {
         "descEn": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 5061,
-        "forks": 740,
-        "hot": 1695,
+        "stars": 5376,
+        "forks": 789,
+        "hot": 2065,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/11021461?s=40&amp;v=4",
@@ -1186,13 +1205,14 @@ module.exports = {
           3756,
           4159,
           4562,
-          5061
+          5061,
+          5376
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 4,
+        "trendRealPoints": 5,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1205,9 +1225,9 @@ module.exports = {
         "descEn": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 57150,
-        "forks": 4729,
-        "hot": 2117,
+        "stars": 57341,
+        "forks": 4666,
+        "hot": 1958,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/254839944?s=40&amp;v=4",
@@ -1246,13 +1266,14 @@ module.exports = {
           56510,
           56788,
           56997,
-          57150
+          57150,
+          57341
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 17,
+        "trendRealPoints": 18,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1265,9 +1286,9 @@ module.exports = {
         "descEn": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 77126,
-        "forks": 6910,
-        "hot": 5043,
+        "stars": 77755,
+        "forks": 6985,
+        "hot": 4898,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/455140?s=40&amp;v=4",
@@ -1302,13 +1323,14 @@ module.exports = {
           75458,
           76102,
           76579,
-          77126
+          77126,
+          77755
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 13,
+        "trendRealPoints": 14,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1321,9 +1343,9 @@ module.exports = {
         "descEn": "Chrome DevTools for coding agents",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 59767,
-        "forks": 4847,
-        "hot": 1105,
+        "stars": 59881,
+        "forks": 4834,
+        "hot": 1061,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/399150?s=40&amp;v=4",
@@ -1362,13 +1384,14 @@ module.exports = {
           59437,
           59567,
           59669,
-          59767
+          59767,
+          59881
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 17,
+        "trendRealPoints": 18,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1381,9 +1404,9 @@ module.exports = {
         "descEn": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 8901,
-        "forks": 1581,
-        "hot": 1279,
+        "stars": 9141,
+        "forks": 1550,
+        "hot": 1220,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/205491838?s=40&amp;v=4",
@@ -1422,13 +1445,14 @@ module.exports = {
           8526,
           8670,
           8785,
-          8901
+          8901,
+          9141
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 17,
+        "trendRealPoints": 18,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1441,9 +1465,9 @@ module.exports = {
         "descEn": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 22119,
-        "forks": 2201,
-        "hot": 1105,
+        "stars": 22204,
+        "forks": 2125,
+        "hot": 1035,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/11162004?s=40&amp;v=4",
@@ -1480,13 +1504,14 @@ module.exports = {
           21796,
           21899,
           22001,
-          22119
+          22119,
+          22204
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 15,
+        "trendRealPoints": 16,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1499,9 +1524,9 @@ module.exports = {
         "descEn": "An open source design system that's fully customizable and agent ready",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 33780,
-        "forks": 2638,
-        "hot": 2042,
+        "stars": 33975,
+        "forks": 2651,
+        "hot": 1803,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/in/15368?s=40&amp;v=4",
@@ -1543,13 +1568,14 @@ module.exports = {
           33253,
           33457,
           33590,
-          33780
+          33780,
+          33975
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 20,
+        "trendRealPoints": 21,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1562,9 +1588,9 @@ module.exports = {
         "descEn": "Enable Hermès Watch Faces on any Apple Watch devices",
         "language": "Objective-C",
         "languageColor": "#438eff",
-        "stars": 2621,
-        "forks": 210,
-        "hot": 277,
+        "stars": 2667,
+        "forks": 214,
+        "hot": 251,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/11896738?s=40&amp;v=4",
@@ -1597,13 +1623,14 @@ module.exports = {
           2533,
           2559,
           2596,
-          2621
+          2621,
+          2667
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 11,
+        "trendRealPoints": 12,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1616,9 +1643,9 @@ module.exports = {
         "descEn": "The personal finance app for everyone (by everyone)",
         "language": "Ruby",
         "languageColor": "#701516",
-        "stars": 18395,
-        "forks": 1617,
-        "hot": 1285,
+        "stars": 18495,
+        "forks": 1589,
+        "hot": 1190,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/187772?s=40&amp;v=4",
@@ -1659,13 +1686,14 @@ module.exports = {
           18016,
           18160,
           18269,
-          18395
+          18395,
+          18495
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 20,
+        "trendRealPoints": 21,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1678,9 +1706,9 @@ module.exports = {
         "descEn": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "stars": 54813,
-        "forks": 3899,
-        "hot": 1179,
+        "stars": 55154,
+        "forks": 3921,
+        "hot": 1465,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/10565871?s=40&amp;v=4",
@@ -1705,13 +1733,14 @@ module.exports = {
         "trend": [
           54190,
           54467,
-          54813
+          54813,
+          55154
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 3,
+        "trendRealPoints": 4,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1724,9 +1753,9 @@ module.exports = {
         "descEn": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 32104,
-        "forks": 2873,
-        "hot": 1163,
+        "stars": 32187,
+        "forks": 2856,
+        "hot": 1068,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/14025786?s=40&amp;v=4",
@@ -1763,13 +1792,14 @@ module.exports = {
           31921,
           32020,
           32046,
-          32104
+          32104,
+          32187
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 15,
+        "trendRealPoints": 16,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1782,9 +1812,9 @@ module.exports = {
         "descEn": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 12463,
-        "forks": 1026,
-        "hot": 3065,
+        "stars": 12796,
+        "forks": 1033,
+        "hot": 3016,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
@@ -1816,13 +1846,14 @@ module.exports = {
           11341,
           11731,
           12110,
-          12463
+          12463,
+          12796
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 10,
+        "trendRealPoints": 11,
         "hasZh": true,
         "zhSource": "auto"
       }
@@ -1837,9 +1868,9 @@ module.exports = {
         "descEn": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
         "language": "CSS",
         "languageColor": "#663399",
-        "stars": 62707,
-        "forks": 3465,
-        "hot": 22657,
+        "stars": 63197,
+        "forks": 3505,
+        "hot": 21544,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/154055839?s=40&amp;v=4",
@@ -1862,7 +1893,6 @@ module.exports = {
           "开发工具"
         ],
         "trend": [
-          43331,
           44282,
           45451,
           46448,
@@ -1891,7 +1921,8 @@ module.exports = {
           61383,
           61874,
           62278,
-          62707
+          62707,
+          63197
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -1910,9 +1941,9 @@ module.exports = {
         "descEn": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 79835,
-        "forks": 5429,
-        "hot": 28876,
+        "stars": 80253,
+        "forks": 5462,
+        "hot": 27928,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/9935415?s=40&amp;v=4",
@@ -1928,7 +1959,6 @@ module.exports = {
         "detail": "给编码代理用的安全审计流程：分阶段执行，输出可独立验证、机器可读的审计结论，而不是「看起来没问题」的口头判断。",
         "tags": [],
         "trend": [
-          54581,
           55767,
           56830,
           57760,
@@ -1957,7 +1987,8 @@ module.exports = {
           78567,
           79052,
           79421,
-          79835
+          79835,
+          80253
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -1976,9 +2007,9 @@ module.exports = {
         "descEn": "Open-source Grok Bot alternative with a virtual machine that bots can use",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 28948,
-        "forks": 4115,
-        "hot": 23013,
+        "stars": 29184,
+        "forks": 4149,
+        "hot": 22104,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/46266943?s=40&amp;v=4",
@@ -2026,13 +2057,14 @@ module.exports = {
           28008,
           28408,
           28681,
-          28948
+          28948,
+          29184
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 26,
+        "trendRealPoints": 27,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2045,9 +2077,9 @@ module.exports = {
         "descEn": "The best way to control Claude Code, Codex and more from any computer or phone",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 83389,
-        "forks": 14669,
-        "hot": 52086,
+        "stars": 84349,
+        "forks": 14777,
+        "hot": 52556,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/51714798?s=40&amp;v=4",
@@ -2065,7 +2097,6 @@ module.exports = {
         "detail": "作者把它叫「agent harness control surface」：代理仍旧跑在你自己的机器上，手机端（iOS / Android）负责查看进度、下指令、接管会话。适合长时间跑任务时人不在电脑前的情况。仓库本身没有填写描述，信息来自 README。",
         "tags": [],
         "trend": [
-          33249,
           36366,
           39628,
           42988,
@@ -2094,7 +2125,8 @@ module.exports = {
           80295,
           81651,
           82551,
-          83389
+          83389,
+          84349
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -2113,9 +2145,9 @@ module.exports = {
         "descEn": "Public repository for Agent Skills",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 202116,
-        "forks": 23649,
-        "hot": 17984,
+        "stars": 202488,
+        "forks": 23701,
+        "hot": 18120,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/122662504?s=40&amp;v=4",
@@ -2138,7 +2170,6 @@ module.exports = {
           "Anthropic"
         ],
         "trend": [
-          185602,
           186068,
           186564,
           186944,
@@ -2167,7 +2198,8 @@ module.exports = {
           200790,
           201283,
           201705,
-          202116
+          202116,
+          202488
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -2186,9 +2218,9 @@ module.exports = {
         "descEn": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 120541,
-        "forks": 10488,
-        "hot": 17127,
+        "stars": 120723,
+        "forks": 10504,
+        "hot": 16982,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/683968?s=40&amp;v=4",
@@ -2211,7 +2243,6 @@ module.exports = {
           "TypeScript"
         ],
         "trend": [
-          106856,
           108378,
           110151,
           111249,
@@ -2240,7 +2271,8 @@ module.exports = {
           119876,
           120101,
           120302,
-          120541
+          120541,
+          120723
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -2259,9 +2291,9 @@ module.exports = {
         "descEn": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 10242,
-        "forks": 1689,
-        "hot": 6628,
+        "stars": 10494,
+        "forks": 1718,
+        "hot": 6697,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
@@ -2290,13 +2322,14 @@ module.exports = {
           9449,
           9734,
           10003,
-          10242
+          10242,
+          10494
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 10,
+        "trendRealPoints": 11,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2309,9 +2342,9 @@ module.exports = {
         "descEn": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 15625,
-        "forks": 1491,
-        "hot": 5859,
+        "stars": 15756,
+        "forks": 1437,
+        "hot": 5980,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/7244317?s=40&amp;v=4",
@@ -2350,13 +2383,14 @@ module.exports = {
           15175,
           15350,
           15484,
-          15625
+          15625,
+          15756
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 17,
+        "trendRealPoints": 18,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2369,15 +2403,15 @@ module.exports = {
         "descEn": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 90309,
-        "forks": 2559,
-        "hot": 44500,
+        "stars": 91002,
+        "forks": 2584,
+        "hot": 43076,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/318131693?s=40&amp;v=4",
           "https://avatars.githubusercontent.com/u/245557608?s=40&amp;v=4",
-          "https://avatars.githubusercontent.com/u/318155171?s=40&amp;v=4",
           "https://avatars.githubusercontent.com/in/15368?s=40&amp;v=4",
+          "https://avatars.githubusercontent.com/u/318155171?s=40&amp;v=4",
           "https://avatars.githubusercontent.com/u/60821280?s=40&amp;v=4"
         ],
         "topics": [],
@@ -2398,13 +2432,14 @@ module.exports = {
           87769,
           88799,
           89597,
-          90309
+          90309,
+          91002
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 5,
+        "trendRealPoints": 6,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2417,9 +2452,9 @@ module.exports = {
         "descEn": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 64161,
-        "forks": 7741,
-        "hot": 17009,
+        "stars": 64403,
+        "forks": 7761,
+        "hot": 15346,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/150592536?s=40&amp;v=4",
@@ -2468,13 +2503,14 @@ module.exports = {
           63076,
           63652,
           63926,
-          64161
+          64161,
+          64403
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 28,
+        "trendRealPoints": 29,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2487,16 +2523,16 @@ module.exports = {
         "descEn": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 43080,
-        "forks": 3958,
-        "hot": 18815,
+        "stars": 43457,
+        "forks": 3990,
+        "hot": 18389,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/1206493?s=40&amp;v=4",
           "https://avatars.githubusercontent.com/u/67929842?s=40&amp;v=4",
+          "https://avatars.githubusercontent.com/u/86464031?s=40&amp;v=4",
           "https://avatars.githubusercontent.com/u/71250493?s=40&amp;v=4",
-          "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
-          "https://avatars.githubusercontent.com/u/5812318?s=40&amp;v=4"
+          "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4"
         ],
         "topics": [],
         "license": "",
@@ -2517,13 +2553,14 @@ module.exports = {
           41873,
           42380,
           42717,
-          43080
+          43080,
+          43457
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 6,
+        "trendRealPoints": 7,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2536,9 +2573,9 @@ module.exports = {
         "descEn": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 118735,
-        "forks": 7112,
-        "hot": 27494,
+        "stars": 119166,
+        "forks": 7142,
+        "hot": 24980,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/43004?s=40&amp;v=4",
@@ -2561,7 +2598,6 @@ module.exports = {
           "界面生成"
         ],
         "trend": [
-          97545,
           98736,
           99926,
           101000,
@@ -2590,7 +2626,8 @@ module.exports = {
           117233,
           117801,
           118276,
-          118735
+          118735,
+          119166
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -2609,9 +2646,9 @@ module.exports = {
         "descEn": "Hunt down social media accounts by username across social networks",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 119083,
-        "forks": 13582,
-        "hot": 24113,
+        "stars": 119415,
+        "forks": 13609,
+        "hot": 24380,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/27065646?s=40&amp;v=4",
@@ -2654,13 +2691,14 @@ module.exports = {
           117839,
           118365,
           118720,
-          119083
+          119083,
+          119415
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 21,
+        "trendRealPoints": 22,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2673,9 +2711,9 @@ module.exports = {
         "descEn": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 33176,
-        "forks": 4004,
-        "hot": 10084,
+        "stars": 33394,
+        "forks": 4029,
+        "hot": 9620,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/223140489?s=40&amp;v=4",
@@ -2698,7 +2736,6 @@ module.exports = {
           "报告生成"
         ],
         "trend": [
-          21501,
           22406,
           22945,
           23639,
@@ -2727,7 +2764,8 @@ module.exports = {
           32526,
           32758,
           32958,
-          33176
+          33176,
+          33394
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -2746,9 +2784,9 @@ module.exports = {
         "descEn": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 14053,
-        "forks": 1733,
-        "hot": 5210,
+        "stars": 14541,
+        "forks": 1760,
+        "hot": 5529,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/43076783?s=40&amp;v=4",
@@ -2784,13 +2822,14 @@ module.exports = {
           13147,
           13449,
           13724,
-          14053
+          14053,
+          14541
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 14,
+        "trendRealPoints": 15,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2803,9 +2842,9 @@ module.exports = {
         "descEn": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 92357,
-        "forks": 8618,
-        "hot": 17828,
+        "stars": 92933,
+        "forks": 8690,
+        "hot": 17617,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/229591595?s=40&amp;v=4",
@@ -2823,7 +2862,6 @@ module.exports = {
         "detail": "把网页当视频模板：用 HTML/CSS 描述画面，由工具逐帧渲染成视频。适合程序化、批量生成视频内容的场景。",
         "tags": [],
         "trend": [
-          76226,
           76761,
           77401,
           78028,
@@ -2852,7 +2890,8 @@ module.exports = {
           90509,
           91206,
           91769,
-          92357
+          92357,
+          92933
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -2871,9 +2910,9 @@ module.exports = {
         "descEn": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 27853,
-        "forks": 2895,
-        "hot": 21662,
+        "stars": 29103,
+        "forks": 2971,
+        "hot": 22883,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
@@ -2908,13 +2947,14 @@ module.exports = {
           23814,
           25354,
           26657,
-          27853
+          27853,
+          29103
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 13,
+        "trendRealPoints": 14,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2927,9 +2967,9 @@ module.exports = {
         "descEn": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 12463,
-        "forks": 1026,
-        "hot": 9025,
+        "stars": 12796,
+        "forks": 1033,
+        "hot": 8756,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
@@ -2961,13 +3001,14 @@ module.exports = {
           11341,
           11731,
           12110,
-          12463
+          12463,
+          12796
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 10,
+        "trendRealPoints": 11,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2980,9 +3021,9 @@ module.exports = {
         "descEn": "Browser automation CLI for AI agents",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 54566,
-        "forks": 3800,
-        "hot": 9856,
+        "stars": 54704,
+        "forks": 3813,
+        "hot": 9951,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/366502?s=40&amp;v=4",
@@ -3027,13 +3068,14 @@ module.exports = {
           54075,
           54254,
           54390,
-          54566
+          54566,
+          54704
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 23,
+        "trendRealPoints": 24,
         "hasZh": true,
         "zhSource": "auto"
       }
