@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795768366832,
+  "updatedAt": 1796346310318,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -2261,6 +2261,30 @@
         "开放格式"
       ],
       "generatedAt": 1795768366831,
+      "model": "deepseek-chat"
+    },
+    "jiwoochris/artex-global": {
+      "purpose": "为安全团队提供多智能体自主渗透测试框架，用于授权防御检测",
+      "detail": "ARTEX 的全球版，基于大语言模型的多智能体自主渗透测试框架，默认英文界面，可切换韩语、中文、西班牙语和日语。项目面向获得授权的防御与检测场景，上游为 Autumn-27/ARTEX，采用 AGPL-3.0 协议。适合安全研究人员和红队在合规前提下开展测试。",
+      "tags": [
+        "渗透测试",
+        "多智能体",
+        "LLM",
+        "安全工具"
+      ],
+      "generatedAt": 1796346309101,
+      "model": "deepseek-chat"
+    },
+    "Jakeschincariol/replica-skill": {
+      "purpose": "给想复刻任意应用的人提供一套 Claude 技能，用于逆向、重建和测试。",
+      "detail": "该项目提供十一个免费的 Claude 技能，流程包括逆向分析目标应用、重建实现、测试缺陷，并修复用户不满之处。仓库以 Python 为主，采用 MIT 许可。适合希望借助 Claude 快速复刻或改进现有应用的开发者。",
+      "tags": [
+        "Claude技能",
+        "应用复刻",
+        "逆向工程",
+        "Python"
+      ],
+      "generatedAt": 1796346310318,
       "model": "deepseek-chat"
     }
   }
