@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796456753817,
+  "updatedAt": 1796471816600,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -2417,6 +2417,66 @@
         "独立引擎"
       ],
       "generatedAt": 1796456753817,
+      "model": "deepseek-chat"
+    },
+    "jundot/omlx": {
+      "purpose": "为 Apple Silicon 用户提供本地 LLM 推理服务，并从菜单栏管理",
+      "detail": "这是一个面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理和 SSD 缓存，可通过 macOS 菜单栏进行管理。适合需要在本地部署和运行大模型推理的开发者或用户。",
+      "tags": [
+        "LLM推理",
+        "Apple Silicon",
+        "macOS",
+        "SSD缓存"
+      ],
+      "generatedAt": 1796471812671,
+      "model": "deepseek-chat"
+    },
+    "unslothai/unsloth": {
+      "purpose": "给本地运行和训练大模型与扩散模型的用户提供图形界面",
+      "detail": "Unsloth 提供本地 UI，用于运行和训练 LLM 及扩散模型。支持 GGUF、MLX 格式，以及 Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等模型。适合希望在本地以图形界面操作模型推理与微调的用户。",
+      "tags": [
+        "本地UI",
+        "模型训练",
+        "LLM",
+        "扩散模型"
+      ],
+      "generatedAt": 1796471813627,
+      "model": "deepseek-chat"
+    },
+    "Niko1221/Strata": {
+      "purpose": "让普通用户在消费级硬件上一键运行大模型",
+      "detail": "Strata 是一个 C++ 编写的推理引擎，支持 Intel、AMD、Nvidia 和 Apple 硬件，并提供 Windows、Linux、Mac 的一键安装。它面向想在个人电脑上本地部署大模型的用户，降低硬件适配和安装门槛。",
+      "tags": [
+        "推理引擎",
+        "本地大模型",
+        "跨平台",
+        "C++"
+      ],
+      "generatedAt": 1796471814543,
+      "model": "deepseek-chat"
+    },
+    "figma/mcp-server-guide": {
+      "purpose": "帮助开发者学习使用 Figma MCP 服务器",
+      "detail": "该仓库是一份指南，说明如何使用 Figma 的 MCP 服务器。内容围绕配置与使用流程展开，面向需要将 Figma 设计数据接入 MCP 相关工具或工作流的开发者。适合希望了解 Figma MCP 集成方式的技术人员参考。",
+      "tags": [
+        "Figma",
+        "MCP",
+        "开发指南",
+        "Python"
+      ],
+      "generatedAt": 1796471815516,
+      "model": "deepseek-chat"
+    },
+    "ArnasDon/wacrm": {
+      "purpose": "给需要自建 WhatsApp 客服与销售系统的团队使用的开源 CRM 模板",
+      "detail": "这是一个可自托管的 WhatsApp CRM 模板，提供共享收件箱、联系人管理、销售管道、群发消息和无代码自动化等功能。项目使用 TypeScript 编写，支持自行部署、定制品牌和二次开发。适合希望掌控数据、按自身业务定制客户沟通流程的中小团队或开发者。",
+      "tags": [
+        "CRM",
+        "WhatsApp",
+        "自托管",
+        "TypeScript"
+      ],
+      "generatedAt": 1796471816600,
       "model": "deepseek-chat"
     }
   }
