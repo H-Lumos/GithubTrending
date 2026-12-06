@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796471816600,
+  "updatedAt": 1796558026149,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -2477,6 +2477,30 @@
         "TypeScript"
       ],
       "generatedAt": 1796471816600,
+      "model": "deepseek-chat"
+    },
+    "RinDig/icm-architect": {
+      "purpose": "帮用户把流程、想法或问题设计成 ICM 工作区目录结构",
+      "detail": "这是一个 Agent 技能，用于将任意流程、想法或问题设计成 ICM 工作区，即以文件夹结构作为智能体架构。它也能把已有文件夹重构为这种结构。适合需要为智能体项目组织目录与工作流的开发者使用。",
+      "tags": [
+        "Agent",
+        "工作区设计",
+        "目录结构",
+        "Python"
+      ],
+      "generatedAt": 1796558025056,
+      "model": "deepseek-chat"
+    },
+    "kunkundi/crossdesk": {
+      "purpose": "为需要远程控制电脑的用户提供轻量跨平台方案，支持浏览器访问。",
+      "detail": "这是一款用 C++ 编写的远程桌面软件，主打轻量化和跨平台运行。它支持通过 Web 客户端访问被控端，无需额外安装专用客户端即可在浏览器中操作。适合需要简单远程协助或远程办公的个人用户和小团队。",
+      "tags": [
+        "远程桌面",
+        "跨平台",
+        "Web客户端",
+        "C++"
+      ],
+      "generatedAt": 1796558026149,
       "model": "deepseek-chat"
     }
   }
