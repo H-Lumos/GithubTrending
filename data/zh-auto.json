@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796631019918,
+  "updatedAt": 1796649907789,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -2513,6 +2513,88 @@
         "NVIDIA Blackwell"
       ],
       "generatedAt": 1796631019918,
+      "model": "deepseek-chat"
+    },
+    "magnitudedev/magnitude": {
+      "purpose": "让普通 Mac 和 PC 用户在本机运行大模型，无需高端显卡。",
+      "detail": "这是一个开源推理引擎，把模型分散到 GPU、内存和 SSD 上，从而在消费级硬件上运行。支持 Apple Silicon、NVIDIA、AMD、Intel 以及纯 CPU 环境。适合想在本地部署大模型但硬件有限的开发者。",
+      "tags": [
+        "推理引擎",
+        "本地部署",
+        "跨平台",
+        "Rust"
+      ],
+      "generatedAt": 1796649901452,
+      "model": "deepseek-chat"
+    },
+    "lukasz-madon/awesome-remote-job": {
+      "purpose": "为寻找远程工作的人汇总职位与资源清单",
+      "detail": "这是一个精选列表，收集远程工作岗位和相关资源，灵感来自 awesome-python 系列清单。内容以链接和条目形式组织，便于浏览和查找。适合正在寻找远程工作机会或了解远程办公资源的求职者参考。",
+      "tags": [
+        "远程工作",
+        "资源清单",
+        "求职"
+      ],
+      "generatedAt": 1796649902614,
+      "model": "deepseek-chat"
+    },
+    "flectar/mail": {
+      "purpose": "面向需要快速、轻量邮件客户端的用户，解决启动慢和内存占用高的问题。",
+      "detail": "这是一个用 Rust 从零构建的邮件客户端，强调原生性能与即时启动。空闲时私有内存约 20 MB，适合注重启动速度和资源占用的用户。",
+      "tags": [
+        "邮件客户端",
+        "Rust",
+        "轻量",
+        "高性能"
+      ],
+      "generatedAt": 1796649903396,
+      "model": "deepseek-chat"
+    },
+    "jackwener/OpenCLI": {
+      "purpose": "让 AI 代理把任意网站变成命令行工具并复用已登录浏览器",
+      "detail": "该项目用 JavaScript 实现，可将任意网站封装为 CLI 命令，并让 AI 代理直接使用用户已登录的浏览器会话。适合需要让 AI 代理访问需登录网站、或希望以命令行方式操作网页的开发者。",
+      "tags": [
+        "CLI",
+        "AI Agent",
+        "浏览器自动化",
+        "JavaScript"
+      ],
+      "generatedAt": 1796649904402,
+      "model": "deepseek-chat"
+    },
+    "avelino/awesome-go": {
+      "purpose": "为 Go 开发者提供精选的框架、库与软件资源清单",
+      "detail": "这是一个社区维护的 Go 资源汇总列表，按类别收录框架、库和软件。适合需要查找 Go 生态工具或参考选型的开发者，可作为日常检索入口。",
+      "tags": [
+        "Go",
+        "资源清单",
+        "开源生态"
+      ],
+      "generatedAt": 1796649905600,
+      "model": "deepseek-chat"
+    },
+    "tt-a1i/archify": {
+      "purpose": "帮开发者把想法、计划或代码库转成可交互图表与单页答案",
+      "detail": "这是一个面向 Claude Code、Codex、Cursor 等 AI 编程工具的 Agent Skill。它支持 10 种图表类型，并提供架构诊断、故事视频和 PR 走查功能，可将任意想法或代码库转化为交互式图表或单页答案。适合需要快速可视化架构、梳理方案或生成 PR 说明的开发者使用。",
+      "tags": [
+        "图表生成",
+        "代码可视化",
+        "AI 编程工具",
+        "架构诊断"
+      ],
+      "generatedAt": 1796649906837,
+      "model": "deepseek-chat"
+    },
+    "nextlevelbuilder/ui-ux-pro-max-skill": {
+      "purpose": "为 AI 编码助手补充 UI/UX 设计能力，帮助开发者构建专业界面。",
+      "detail": "该项目是一个 AI 技能包，为 AI 编程助手提供跨平台的专业 UI/UX 设计知识。主语言为 Python，可配合多种 AI 编码工具使用。适合希望借助 AI 提升界面设计质量的开发者与设计人员。",
+      "tags": [
+        "UI设计",
+        "UX",
+        "AI技能",
+        "Python"
+      ],
+      "generatedAt": 1796649907789,
       "model": "deepseek-chat"
     }
   }
