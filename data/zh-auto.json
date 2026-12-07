@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796558026149,
+  "updatedAt": 1796631019918,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -2501,6 +2501,18 @@
         "C++"
       ],
       "generatedAt": 1796558026149,
+      "model": "deepseek-chat"
+    },
+    "jesdga95/basalt": {
+      "purpose": "为需要在 NVIDIA Blackwell 上本地运行模型的开发者提供推理引擎",
+      "detail": "Basalt 是一个用 C++ 编写的本地推理引擎，针对 NVIDIA Blackwell 架构做了优化。仓库未提供更多说明，具体支持的模型格式、接口和使用方式需进仓库查看。适合关注本地部署与 Blackwell 硬件加速的开发者评估。",
+      "tags": [
+        "C++",
+        "推理引擎",
+        "本地部署",
+        "NVIDIA Blackwell"
+      ],
+      "generatedAt": 1796631019918,
       "model": "deepseek-chat"
     }
   }
