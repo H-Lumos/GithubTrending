@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796649907789,
+  "updatedAt": 1796727336448,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -2595,6 +2595,100 @@
         "Python"
       ],
       "generatedAt": 1796649907789,
+      "model": "deepseek-chat"
+    },
+    "helm/helm": {
+      "purpose": "为 Kubernetes 用户提供应用打包与部署管理工具",
+      "detail": "Helm 是 Kubernetes 的包管理器，用 Chart 描述一组相关资源，支持安装、升级、回滚和卸载。它帮助团队以可复用的方式管理复杂应用的部署配置。适合使用 Kubernetes 部署和管理应用的开发者与运维人员。",
+      "tags": [
+        "Kubernetes",
+        "包管理",
+        "Go",
+        "部署"
+      ],
+      "generatedAt": 1796727327046,
+      "model": "deepseek-chat"
+    },
+    "prettier/prettier": {
+      "purpose": "为开发者提供统一风格的代码格式化工具，解决代码风格不一致问题。",
+      "detail": "Prettier 是一个有明确倾向的代码格式化器，支持 JavaScript 等多种语言。它会按固定规则重新排版代码，减少团队在风格上的争论。适合个人开发者与团队在编辑器和 CI 中统一代码格式。",
+      "tags": [
+        "代码格式化",
+        "JavaScript",
+        "开发工具"
+      ],
+      "generatedAt": 1796727328284,
+      "model": "deepseek-chat"
+    },
+    "fluxcd/flux2": {
+      "purpose": "为 Kubernetes 用户提供基于 GitOps 的持续交付方案",
+      "detail": "Flux 是一套面向 Kubernetes 的持续交付工具，通过 GitOps Toolkit 实现声明式部署与同步。它开放且可扩展，可对接 Git 仓库自动拉取并应用配置变更。适合使用 Kubernetes 并希望以 Git 作为唯一事实来源管理集群状态的团队。",
+      "tags": [
+        "Kubernetes",
+        "GitOps",
+        "持续交付",
+        "Go"
+      ],
+      "generatedAt": 1796727329577,
+      "model": "deepseek-chat"
+    },
+    "elastic/elasticsearch": {
+      "purpose": "为开发者提供分布式全文搜索与数据分析引擎",
+      "detail": "Elasticsearch 是一个基于 Java 的开源分布式搜索引擎，提供 RESTful 接口。它支持全文检索、结构化查询和聚合分析，可横向扩展以处理大规模数据。适合需要构建搜索功能或日志分析平台的开发与运维团队。",
+      "tags": [
+        "搜索引擎",
+        "分布式",
+        "RESTful",
+        "Java"
+      ],
+      "generatedAt": 1796727330955,
+      "model": "deepseek-chat"
+    },
+    "rancher/rancher": {
+      "purpose": "为运维和平台团队提供容器与 Kubernetes 集群的统一管理平台",
+      "detail": "Rancher 是一个用 Go 编写的完整容器管理平台，用于部署和运维 Kubernetes 集群。它支持对多个集群进行集中管理，并提供容器相关的基础设施管理能力。适合需要统一管理容器环境的运维人员与平台团队使用。",
+      "tags": [
+        "容器管理",
+        "Kubernetes",
+        "运维平台"
+      ],
+      "generatedAt": 1796727332680,
+      "model": "deepseek-chat"
+    },
+    "goharbor/harbor": {
+      "purpose": "为需要安全存储和分发容器镜像的团队提供开源镜像仓库",
+      "detail": "Harbor 是 CNCF 毕业的开源容器镜像仓库，用于管理容器镜像及其他 OCI 制品。它通过策略、基于角色的访问控制、漏洞扫描和签名等机制保障制品安全。适合需要私有镜像仓库与合规管控的开发和运维团队使用。",
+      "tags": [
+        "容器镜像仓库",
+        "OCI制品",
+        "安全扫描",
+        "访问控制"
+      ],
+      "generatedAt": 1796727333722,
+      "model": "deepseek-chat"
+    },
+    "zeux/meshoptimizer": {
+      "purpose": "为图形开发者提供网格优化库，减小网格体积并提升渲染速度",
+      "detail": "该 C++ 库通过重排顶点与索引、简化网格等方式降低网格数据量，从而加快渲染。它面向需要处理 3D 网格的图形程序员，可作为渲染管线中的优化组件使用。",
+      "tags": [
+        "网格优化",
+        "C++",
+        "3D图形",
+        "渲染性能"
+      ],
+      "generatedAt": 1796727334823,
+      "model": "deepseek-chat"
+    },
+    "grafana/loki": {
+      "purpose": "为运维和开发人员提供可扩展的日志聚合与查询系统",
+      "detail": "Loki 是受 Prometheus 启发的日志聚合系统，采用标签索引而非全文索引，存储成本较低。它可与 Grafana 集成进行日志查询和可视化，适合需要集中管理日志的运维与开发团队。",
+      "tags": [
+        "日志聚合",
+        "可观测性",
+        "Grafana",
+        "Go"
+      ],
+      "generatedAt": 1796727336448,
       "model": "deepseek-chat"
     }
   }
