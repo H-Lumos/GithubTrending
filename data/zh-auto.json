@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796727336448,
+  "updatedAt": 1796815314550,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -2689,6 +2689,76 @@
         "Go"
       ],
       "generatedAt": 1796727336448,
+      "model": "deepseek-chat"
+    },
+    "hindsightai/hindsight": {
+      "purpose": "为 AI 智能体提供可学习记忆能力的 Python 工具",
+      "detail": "Hindsight 是一个用 Python 实现的智能体记忆组件，主打记忆会随使用而学习。仓库描述仅说明它是「会学习的智能体记忆」，未提供更多功能细节。适合需要为智能体加入持久记忆能力的开发者参考。",
+      "tags": [
+        "智能体",
+        "记忆",
+        "Python"
+      ],
+      "generatedAt": 1796815308862,
+      "model": "deepseek-chat"
+    },
+    "PurpleDoubleD/locally-uncensored": {
+      "purpose": "为桌面用户提供本地运行的 AI 工作台，无需云端和命令行即可使用。",
+      "detail": "这是一个集聊天、图像与视频生成、编码代理于一体的本地 AI 工作室，面向 Windows 和 Linux 桌面用户。应用以免费开源形式提供，不依赖 Docker、终端或云服务，降低了本地部署 AI 能力的门槛。适合希望在本地隐私环境中使用多种 AI 功能的个人用户。",
+      "tags": [
+        "本地AI",
+        "桌面应用",
+        "开源",
+        "多模态"
+      ],
+      "generatedAt": 1796815309968,
+      "model": "deepseek-chat"
+    },
+    "langbot-app/LangBot": {
+      "purpose": "面向开发者，用于在多 IM 平台快速搭建生产级智能机器人",
+      "detail": "LangBot 是一个生产级多平台智能机器人开发平台，支持 Discord、Slack、LINE、Telegram、微信、飞书、钉钉、QQ、Matrix 等渠道。提供 Agent 与知识库编排、插件系统，可对接 ChatGPT、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、Ollama 等模型与服务。适合需要在多个即时通讯平台部署智能客服或助手的开发团队。",
+      "tags": [
+        "智能机器人",
+        "多平台",
+        "Agent",
+        "插件系统"
+      ],
+      "generatedAt": 1796815311367,
+      "model": "deepseek-chat"
+    },
+    "ethanplusai/sellbird": {
+      "purpose": "给需要冷邮件外联的销售和创业者，用AI自动找客户并发送邮件。",
+      "detail": "Sellbird 是一个开源外联平台，运行在 Claude 或 ChatGPT 订阅计划上。它能查找公司和决策人、验证邮箱、撰写个性化冷邮件、发送并处理回复。适合做 B2B 销售或增长、希望用自有 AI 订阅完成外联流程的团队。",
+      "tags": [
+        "冷邮件外联",
+        "销售自动化",
+        "AI写作",
+        "开源"
+      ],
+      "generatedAt": 1796815312596,
+      "model": "deepseek-chat"
+    },
+    "XiaomingX/ai-money-maker-handbook": {
+      "purpose": "面向想用 AI 做副业增收的人，提供副业项目思路与操作指南。",
+      "detail": "这是一个 AI 副业赚钱项目合集，介绍如何利用 AI 开展副业并获取额外收入。仓库以 CSS 为主，内容偏向文档与页面展示，并提供英文版本供参考。适合希望了解 AI 副业方向、寻找可落地项目的读者浏览。",
+      "tags": [
+        "AI副业",
+        "赚钱指南",
+        "项目合集"
+      ],
+      "generatedAt": 1796815313588,
+      "model": "deepseek-chat"
+    },
+    "Asymptote-Labs/agent-beacon": {
+      "purpose": "为 AI 智能体提供跨框架、可自我改进的记忆层",
+      "detail": "该项目用 Go 实现，为 AI 智能体提供跨框架（cross-harness）的记忆层，并支持自我改进。适合需要让智能体在不同运行框架间共享和积累记忆的开发者。仓库描述中提供了 Discord 社区链接。",
+      "tags": [
+        "AI 智能体",
+        "记忆层",
+        "Go",
+        "跨框架"
+      ],
+      "generatedAt": 1796815314550,
       "model": "deepseek-chat"
     }
   }
