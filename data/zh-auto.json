@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796815314550,
+  "updatedAt": 1796912886610,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -2759,6 +2759,111 @@
         "跨框架"
       ],
       "generatedAt": 1796815314550,
+      "model": "deepseek-chat"
+    },
+    "forcedotcom/sf-skills": {
+      "purpose": "为使用 AI 工具开发 Salesforce 应用的开发者提供技能集合",
+      "detail": "这是 Salesforce 官方整理的 agent skills 集合，用于辅助构建应用。项目针对 Agentforce Vibes 做了优化，同时兼容各类 AI 工具。适合在 Salesforce 平台上借助 AI 辅助开发的开发者参考使用。",
+      "tags": [
+        "Salesforce",
+        "AI 工具",
+        "开发技能",
+        "Python"
+      ],
+      "generatedAt": 1796912878179,
+      "model": "deepseek-chat"
+    },
+    "NousResearch/hermes-agent": {
+      "purpose": "面向希望长期使用并逐步扩展能力的 AI 智能体用户",
+      "detail": "这是一个用 Python 实现的 AI 智能体项目，官方定位为随用户一起成长的 agent。仓库描述较简短，未提供更多功能细节，具体能力与使用方式需进仓库查看。适合关注可扩展智能体框架的开发者参考。",
+      "tags": [
+        "AI Agent",
+        "Python",
+        "智能体框架"
+      ],
+      "generatedAt": 1796912879137,
+      "model": "deepseek-chat"
+    },
+    "zed-industries/gpui": {
+      "purpose": "为 Rust 开发者提供 GPU 加速的桌面 UI 框架，兼顾即时与保留两种模式",
+      "detail": "GPUI 是 Zed 团队开源的 Rust UI 框架，利用 GPU 加速渲染界面。它同时支持即时模式和保留模式，开发者可按场景选择。适合用 Rust 构建高性能桌面应用的开发者。",
+      "tags": [
+        "Rust",
+        "UI框架",
+        "GPU加速",
+        "桌面应用"
+      ],
+      "generatedAt": 1796912880122,
+      "model": "deepseek-chat"
+    },
+    "koala73/worldmonitor": {
+      "purpose": "为关注地缘政治与风险的从业者提供实时全球情报面板",
+      "detail": "该项目是开源实时全球情报仪表盘，同时提供 REST API 和 MCP 服务器。可查看地缘政治动态、冲突、航运咽喉要道、市场行情与国家风险等信息。适合分析师、研究人员和开发者通过界面或接口获取并集成实时数据。",
+      "tags": [
+        "地缘政治",
+        "实时监控",
+        "开源",
+        "API"
+      ],
+      "generatedAt": 1796912881606,
+      "model": "deepseek-chat"
+    },
+    "MiniMax-AI/minimax-code": {
+      "purpose": "为受成本与注意力限制的开发者提供 MiniMax 代码智能工具",
+      "detail": "该项目是 MiniMax 推出的代码智能工具，主语言为 TypeScript，官方描述强调在成本与注意力约束下交付智能能力。仓库未提供更详细的 README 说明，具体功能与使用方式需进仓库查看。适合关注低成本代码智能方案的开发者参考。",
+      "tags": [
+        "代码智能",
+        "TypeScript",
+        "成本优化"
+      ],
+      "generatedAt": 1796912882539,
+      "model": "deepseek-chat"
+    },
+    "laravel/rust": {
+      "purpose": "面向想用 Rust 构建全栈 Web 应用的开发者，提供一体化框架。",
+      "detail": "这是 Laravel 生态下的 Rust 全栈 Web 框架，面向有较高要求的应用开发。仓库主语言为 TypeScript，官方描述仅说明其定位，未提供更多功能细节。适合关注 Laravel 风格、希望尝试 Rust 全栈方案的开发者进一步查看仓库。",
+      "tags": [
+        "Rust",
+        "全栈框架",
+        "Web 开发",
+        "Laravel"
+      ],
+      "generatedAt": 1796912883418,
+      "model": "deepseek-chat"
+    },
+    "laravel/rust-framework": {
+      "purpose": "给熟悉 Laravel 的 Rust 开发者提供同风格 Web 框架",
+      "detail": "这是 Laravel 框架的 Rust 实现，面向需要构建较大规模 Web 应用的开发者。它沿用 Laravel 的框架理念，让习惯 Laravel 的团队可以用 Rust 开发后端。适合关注性能、又希望保留 Laravel 开发体验的 Rust 用户。",
+      "tags": [
+        "Rust",
+        "Web框架",
+        "Laravel"
+      ],
+      "generatedAt": 1796912884603,
+      "model": "deepseek-chat"
+    },
+    "BaaRai/ARTEX": {
+      "purpose": "给安全测试人员提供自托管、模型无关的自主渗透测试系统",
+      "detail": "ARTEX 是一个 AI 驱动的自主渗透测试系统，可自托管部署，不绑定特定模型。其特点是发现结果附带证据支撑，便于核验。项目为 Autumn-27/ARTEX 的社区延续版本，采用 AGPL-3.0 协议，适合需要自主开展安全评估的团队或个人。",
+      "tags": [
+        "渗透测试",
+        "AI",
+        "自托管",
+        "Go"
+      ],
+      "generatedAt": 1796912885520,
+      "model": "deepseek-chat"
+    },
+    "lemomo-ai/lemo-opuscar": {
+      "purpose": "为用 Claude Code 做视频的人提供 99 种现成代码影片风格工具箱",
+      "detail": "该项目把每种影片风格封装成风格提示词加一段完全由代码生成的演示片，不依赖视频模型。内置 99 种可直接使用的风格，也支持制作自定义风格。适合使用 Claude Code 生成影片、需要统一视觉风格的创作者和开发者。",
+      "tags": [
+        "Claude Code",
+        "影片风格",
+        "代码生成",
+        "工具箱"
+      ],
+      "generatedAt": 1796912886610,
       "model": "deepseek-chat"
     }
   }
