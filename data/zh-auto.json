@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796912886610,
+  "updatedAt": 1796926207227,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -2864,6 +2864,18 @@
         "工具箱"
       ],
       "generatedAt": 1796912886610,
+      "model": "deepseek-chat"
+    },
+    "arjun988/blender-skills": {
+      "purpose": "为使用 AI 编程助手的 3D 创作者提供 Blender 技能集",
+      "detail": "该项目提供 94 个面向 Blender 的专项技能，通过 MCP 接入 Cursor、Claude Code、Kiro 和 Codex 等 AI 编程工具。覆盖从 blockout 到引擎导出的生产流程，主语言为 TypeScript。适合希望借助 AI 助手提升 Blender 建模与导出效率的开发者与美术人员。",
+      "tags": [
+        "Blender",
+        "MCP",
+        "AI 编程助手",
+        "3D 工作流"
+      ],
+      "generatedAt": 1796926207227,
       "model": "deepseek-chat"
     }
   }
