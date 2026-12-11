@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796926207227,
+  "updatedAt": 1797001577719,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -2876,6 +2876,77 @@
         "3D 工作流"
       ],
       "generatedAt": 1796926207227,
+      "model": "deepseek-chat"
+    },
+    "KKKKhazix/khazix-skills": {
+      "purpose": "给使用 Claude Code 等 AI 代理的开发者提供一套可复用的技能合集。",
+      "detail": "这是数字生命卡兹克开源的 AI Skills 合集，包含 agent-cast 多模型协作、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer 等技能。项目以 Python 实现，面向 Claude Code、Codex 及 40 多个代理环境，适合希望为 AI 代理扩展具体能力的开发者参考或直接使用。",
+      "tags": [
+        "AI 代理",
+        "技能合集",
+        "多模型协作",
+        "Python"
+      ],
+      "generatedAt": 1797001571477,
+      "model": "deepseek-chat"
+    },
+    "MervinPraison/PraisonAI": {
+      "purpose": "为受监管团队和本地部署需求者提供离线运行的 Python AI 智能体框架",
+      "detail": "PraisonAI 是一个开源 Python 智能体框架，支持完全离线运行，适合对数据合规要求高的受监管团队，以及希望在本机使用 AI 的个人。项目以 Python 为主要语言，核心定位是让智能体在本地环境中工作，不依赖外部服务。",
+      "tags": [
+        "Python",
+        "AI 智能体",
+        "离线运行",
+        "隐私合规"
+      ],
+      "generatedAt": 1797001572738,
+      "model": "deepseek-chat"
+    },
+    "weave-os/router": {
+      "purpose": "为智能体系统按提示词选择合适模型，降低调用成本",
+      "detail": "这是一个用 Go 编写的模型路由器，面向构建智能体系统的开发者。它能在 50 毫秒内把每个提示词路由到合适的模型，只需更换接口端点即可将成本降低 40% 至 70%。适合需要控制多模型调用开销的团队。",
+      "tags": [
+        "模型路由",
+        "智能体",
+        "Go",
+        "成本优化"
+      ],
+      "generatedAt": 1797001573989,
+      "model": "deepseek-chat"
+    },
+    "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+      "purpose": "给《流放之路2》玩家离线规划角色配装与天赋树的工具",
+      "detail": "这是一个离线构建规划器，可计算技能DPS、持续伤害、生命/魔力/护盾总量及保留，并计入光环、增益、诅咒和怪物抗性等因素。支持全部技能与辅助宝石、大部分天赋和物品词缀，含完整召唤物与组队辅助构建支持。天赋树规划器支持珠宝与按住Shift批量分配节点。适合需要精细配装和伤害验证的PoE2玩家。",
+      "tags": [
+        "游戏工具",
+        "配装规划",
+        "流放之路2",
+        "Lua"
+      ],
+      "generatedAt": 1797001575225,
+      "model": "deepseek-chat"
+    },
+    "xtool-org/xtool": {
+      "purpose": "让非 macOS 平台的 Swift 开发者构建和部署 iOS 应用",
+      "detail": "xtool 是跨平台的 Xcode 替代工具，基于 SwiftPM 在 Linux、Windows 和 macOS 上构建并部署 iOS 应用。它面向需要在非 Mac 环境开发 iOS 应用的 Swift 开发者，用 Swift 编写。",
+      "tags": [
+        "iOS开发",
+        "跨平台",
+        "SwiftPM",
+        "构建工具"
+      ],
+      "generatedAt": 1797001576656,
+      "model": "deepseek-chat"
+    },
+    "dmtrKovalenko/fframes": {
+      "purpose": "给需要程序化生成视频的开发者，提供快速的渲染框架",
+      "detail": "这是一个用 Rust 编写的程序化视频渲染框架，主打渲染速度快。开发者可以用代码定义视频内容并渲染输出，适合需要批量或自动化生成视频的场景。",
+      "tags": [
+        "Rust",
+        "视频渲染",
+        "程序化生成"
+      ],
+      "generatedAt": 1797001577719,
       "model": "deepseek-chat"
     }
   }
