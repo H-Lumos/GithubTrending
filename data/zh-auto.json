@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797001577719,
+  "updatedAt": 1797086870945,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -2947,6 +2947,18 @@
         "程序化生成"
       ],
       "generatedAt": 1797001577719,
+      "model": "deepseek-chat"
+    },
+    "twobirdsfly/Hentai-Park": {
+      "purpose": "为需要跨平台浏览成人内容的用户提供聚合搜索与阅读播放客户端",
+      "detail": "这是一个用 TypeScript 开发的跨平台客户端，聚合图集、视频、音声、小说与游戏资源。支持统一搜索、排行榜、阅读与播放、订阅追更、离线下载和隐私保护。适合希望在单一客户端内管理多类成人内容并离线使用的用户。",
+      "tags": [
+        "跨平台客户端",
+        "内容聚合",
+        "离线下载",
+        "隐私保护"
+      ],
+      "generatedAt": 1797086870945,
       "model": "deepseek-chat"
     }
   }
