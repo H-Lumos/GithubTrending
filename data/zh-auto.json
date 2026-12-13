@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797086870945,
+  "updatedAt": 1797168486559,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -2959,6 +2959,54 @@
         "隐私保护"
       ],
       "generatedAt": 1797086870945,
+      "model": "deepseek-chat"
+    },
+    "KeygraphHQ/shannon": {
+      "purpose": "为开发团队在发布前自动验证 Web 应用与 API 漏洞的 AI 渗透测试工具",
+      "detail": "Shannon 会分析源代码、识别攻击路径，并实际执行漏洞利用来验证问题是否真实存在。它面向 Web 应用和 API，强调在进入生产环境前证明漏洞可利用性。适合需要自动化安全验证的开发与安全团队使用。",
+      "tags": [
+        "AI 渗透测试",
+        "Web 安全",
+        "漏洞验证",
+        "TypeScript"
+      ],
+      "generatedAt": 1797168483965,
+      "model": "deepseek-chat"
+    },
+    "AlexsJones/llmfit": {
+      "purpose": "帮用户在本地硬件上快速找到可运行的 LLM 模型与提供商",
+      "detail": "这是一个用 Rust 编写的命令行工具，覆盖数百个模型和提供商。用户只需执行一条命令，即可判断哪些模型能在自己的硬件上运行。适合需要在本地部署大模型、但不想逐个手动测试兼容性的开发者。",
+      "tags": [
+        "Rust",
+        "LLM",
+        "命令行工具",
+        "硬件兼容性"
+      ],
+      "generatedAt": 1797168484804,
+      "model": "deepseek-chat"
+    },
+    "antoniaci/blackbird": {
+      "purpose": "帮助调查人员按用户名和邮箱在社交网络中查找账号",
+      "detail": "Blackbird 是一个 OSINT 工具，用 Python 编写，支持通过用户名和邮箱在社交网络上检索账号。适合安全研究人员、调查人员或需要做公开信息核查的用户使用。",
+      "tags": [
+        "OSINT",
+        "账号搜索",
+        "Python",
+        "社交网络"
+      ],
+      "generatedAt": 1797168485679,
+      "model": "deepseek-chat"
+    },
+    "abhinavxd/libredesk": {
+      "purpose": "给需要自建客服系统的团队，提供单文件部署的开源工单平台",
+      "detail": "Libredesk 是一个开源、自托管的客户支持工单系统，编译为单个二进制文件即可运行，部署和维护成本较低。它定位为 Intercom、Zendesk、Chatwoot 的轻量替代方案，适合希望数据自主可控、不想依赖第三方 SaaS 的中小团队使用。",
+      "tags": [
+        "客服工单",
+        "自托管",
+        "Go",
+        "开源"
+      ],
+      "generatedAt": 1797168486559,
       "model": "deepseek-chat"
     }
   }
