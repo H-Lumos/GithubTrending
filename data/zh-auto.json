@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797168486559,
+  "updatedAt": 1797257061071,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -3007,6 +3007,65 @@
         "开源"
       ],
       "generatedAt": 1797168486559,
+      "model": "deepseek-chat"
+    },
+    "horizon-rust/horizon": {
+      "purpose": "面向想用 Rust 重写 Minecraft 的开发者，提供可参考的实现。",
+      "detail": "该项目用 Rust 重写 Minecraft 26.3，仓库描述仅说明这一目标。适合关注 Rust 游戏开发、想研究 Minecraft 类项目实现方式的开发者。具体功能与完成度需进仓库查看。",
+      "tags": [
+        "Rust",
+        "Minecraft",
+        "游戏开发"
+      ],
+      "generatedAt": 1797257056874,
+      "model": "deepseek-chat"
+    },
+    "openai/skills": {
+      "purpose": "为 Codex 用户提供可复用的技能目录，便于扩展其能力。",
+      "detail": "该仓库是 Codex 的技能目录，收录可供 Codex 调用的技能集合。仓库以 Python 为主要语言，适合使用 Codex 并希望按需扩展其能力的开发者参考。",
+      "tags": [
+        "Codex",
+        "技能目录",
+        "Python",
+        "AI 工具"
+      ],
+      "generatedAt": 1797257057951,
+      "model": "deepseek-chat"
+    },
+    "qbittorrent/qBittorrent": {
+      "purpose": "为需要下载 BT 资源的用户提供开源 BitTorrent 客户端。",
+      "detail": "qBittorrent 是一个用 C++ 编写的 BitTorrent 客户端，用于下载和分享种子资源。项目以开源方式发布，适合希望使用自由软件替代闭源 BT 客户端的普通用户。",
+      "tags": [
+        "BitTorrent",
+        "下载工具",
+        "C++",
+        "开源"
+      ],
+      "generatedAt": 1797257059145,
+      "model": "deepseek-chat"
+    },
+    "openai/openai-cookbook": {
+      "purpose": "为开发者提供 OpenAI API 的使用示例与指南，帮助快速上手。",
+      "detail": "仓库以 Jupyter Notebook 形式收录使用 OpenAI API 的示例和指南，覆盖常见调用场景。内容面向希望学习 API 用法的开发者，可作为参考实现和入门材料。",
+      "tags": [
+        "OpenAI API",
+        "示例教程",
+        "Jupyter Notebook",
+        "开发者指南"
+      ],
+      "generatedAt": 1797257060060,
+      "model": "deepseek-chat"
+    },
+    "Genymobile/scrcpy": {
+      "purpose": "给开发者和测试人员用，在电脑上显示并控制安卓设备。",
+      "detail": "scrcpy 通过 USB 或无线连接把安卓设备的屏幕投射到电脑，并可用鼠标键盘直接操作设备。项目以 C 语言实现，无需在设备上安装应用，也不需要 root 权限。适合需要在大屏上操作手机、调试应用或录制演示的用户。",
+      "tags": [
+        "Android",
+        "屏幕镜像",
+        "远程控制",
+        "C"
+      ],
+      "generatedAt": 1797257061071,
       "model": "deepseek-chat"
     }
   }
