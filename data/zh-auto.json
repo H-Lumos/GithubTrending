@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797257061071,
+  "updatedAt": 1797363125757,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -3066,6 +3066,42 @@
         "C"
       ],
       "generatedAt": 1797257061071,
+      "model": "deepseek-chat"
+    },
+    "danieldaeschle/rusty-teams": {
+      "purpose": "为需要轻量原生客户端的用户提供快速访问 Microsoft Teams 聊天的工具。",
+      "detail": "这是一个用 Rust 编写的原生 Microsoft Teams 聊天客户端，主打快速启动与低资源占用。项目面向希望摆脱网页版或 Electron 客户端、追求更轻量聊天体验的用户。目前仓库仅提供简短描述，具体功能与支持范围需进仓库查看。",
+      "tags": [
+        "Rust",
+        "Microsoft Teams",
+        "聊天客户端",
+        "原生应用"
+      ],
+      "generatedAt": 1797363123953,
+      "model": "deepseek-chat"
+    },
+    "openai/plugins": {
+      "purpose": "为开发者提供接入 OpenAI 插件能力的示例与工具。",
+      "detail": "该仓库是 OpenAI Plugins 的官方代码仓库，主语言为 JavaScript。仓库提供插件相关的示例代码与工具，供开发者了解并接入 OpenAI 插件机制。适合希望为 ChatGPT 等产品开发插件的开发者参考。",
+      "tags": [
+        "OpenAI",
+        "插件",
+        "JavaScript",
+        "ChatGPT"
+      ],
+      "generatedAt": 1797363124810,
+      "model": "deepseek-chat"
+    },
+    "EL4CTEO/blender-skills": {
+      "purpose": "为使用 AI 编程助手的 Blender 用户提供建模到导出的工作流技能",
+      "detail": "仓库把 Blender 5.3 的专业工作流封装成 Agent Skills，覆盖建模、UV、PBR、烘焙、绑定、动画、导出与质检等环节。适用于 Claude Code、Codex、Gemini CLI、Copilot 和 Cursor 等工具，让助手按既定流程执行 Blender 任务。适合需要自动化或规范化 3D 制作流程的开发者与美术人员。",
+      "tags": [
+        "Blender",
+        "Agent Skills",
+        "3D工作流",
+        "Python"
+      ],
+      "generatedAt": 1797363125757,
       "model": "deepseek-chat"
     }
   }
