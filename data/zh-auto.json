@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797363125757,
+  "updatedAt": 1797421486780,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -3102,6 +3102,90 @@
         "Python"
       ],
       "generatedAt": 1797363125757,
+      "model": "deepseek-chat"
+    },
+    "shanraisshan/claude-code-best-practice": {
+      "purpose": "帮助使用 Claude Code 的开发者从随意编码过渡到工程化智能体开发。",
+      "detail": "该仓库围绕 Claude Code 的最佳实践展开，主题是从 vibe coding 走向 agentic engineering。内容以 HTML 形式组织，适合希望规范 Claude Code 使用方式、提升智能体开发质量的开发者参考。",
+      "tags": [
+        "Claude Code",
+        "最佳实践",
+        "智能体工程",
+        "开发工具"
+      ],
+      "generatedAt": 1797421478117,
+      "model": "deepseek-chat"
+    },
+    "Zaneris/passenger": {
+      "purpose": "为 C#/.NET 开发者提供跨平台开源 IDE，集成编辑、调试与性能分析。",
+      "detail": "基于 Avalonia 构建，支持 Windows、macOS 和 Linux。编辑器由 Roslyn 驱动，自带调试器并支持热重载，还提供 CPU 与内存分析器。包含 Avalonia 和 WPF 的 XAML 工具，以及供编码代理使用的 MCP 服务器。",
+      "tags": [
+        "C#",
+        ".NET",
+        "IDE",
+        "Avalonia"
+      ],
+      "generatedAt": 1797421479360,
+      "model": "deepseek-chat"
+    },
+    "jamwithai/production-agentic-rag-course": {
+      "purpose": "面向想学习生产级 RAG 系统的开发者，通过动手实现 arXiv 论文助手掌握检索增强生成。",
+      "detail": "这是一个以学习者为中心的课程项目，目标是构建能自动抓取学术论文、理解内容并回答研究问题的完整研究助手系统。课程强调先打好关键词搜索基础，再引入向量实现混合检索，而非直接跳到向量搜索。适合希望掌握 RAG 工程实践与生产级最佳实践的开发者。",
+      "tags": [
+        "RAG",
+        "检索增强生成",
+        "AI 工程",
+        "课程"
+      ],
+      "generatedAt": 1797421481331,
+      "model": "deepseek-chat"
+    },
+    "vllm-project/vllm-ascend": {
+      "purpose": "为在华为昇腾硬件上运行 vLLM 推理的开发者提供硬件插件。",
+      "detail": "这是社区维护的 vLLM 硬件插件，用于在华为昇腾 NPU 上部署和运行 vLLM 推理服务。仓库以 Python 为主，作为 vLLM 的硬件适配层，使昇腾设备能够接入 vLLM 的推理流程。适合需要在昇腾平台上使用 vLLM 进行模型推理的开发者与运维人员。",
+      "tags": [
+        "vLLM",
+        "昇腾",
+        "NPU",
+        "推理"
+      ],
+      "generatedAt": 1797421482874,
+      "model": "deepseek-chat"
+    },
+    "aquasecurity/trivy": {
+      "purpose": "帮助安全与运维人员扫描容器、K8s、代码仓库和云环境中的漏洞与配置风险。",
+      "detail": "Trivy 是一个用 Go 编写的安全扫描工具，可检测漏洞、错误配置、密钥泄露并生成 SBOM。它覆盖容器镜像、Kubernetes、代码仓库和云环境等多种目标，适合 DevSecOps 流程中的安全审计与持续集成使用。",
+      "tags": [
+        "安全扫描",
+        "漏洞检测",
+        "容器安全",
+        "SBOM"
+      ],
+      "generatedAt": 1797421484160,
+      "model": "deepseek-chat"
+    },
+    "gofiber/fiber": {
+      "purpose": "给 Go 开发者提供受 Express 启发的轻量 Web 框架，快速构建 HTTP 服务。",
+      "detail": "Fiber 是一个用 Go 编写的 Web 框架，设计思路借鉴 Express，适合需要简洁 API 和快速上手的后端服务开发。项目以高性能和低内存占用为特点，提供路由、中间件等常见 Web 开发能力。适合用 Go 构建 API 服务或小型 Web 应用的开发者。",
+      "tags": [
+        "Go",
+        "Web框架",
+        "HTTP",
+        "后端开发"
+      ],
+      "generatedAt": 1797421485227,
+      "model": "deepseek-chat"
+    },
+    "MengTo/Skills": {
+      "purpose": "为使用 AI 编程代理的设计师和开发者提供可复用的技能集。",
+      "detail": "仓库面向使用 Codex、Claude、Cursor 等 AI 编程代理的设计师与开发者，提供一组 Agent skills。内容以 HTML 为主，可作为技能说明或示例参考。适合希望把设计工作流接入 AI 代理的人群。",
+      "tags": [
+        "AI编程代理",
+        "设计工具",
+        "技能集",
+        "HTML"
+      ],
+      "generatedAt": 1797421486780,
       "model": "deepseek-chat"
     }
   }
