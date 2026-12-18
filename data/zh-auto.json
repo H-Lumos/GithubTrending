@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797421486780,
+  "updatedAt": 1797571349556,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -3186,6 +3186,30 @@
         "HTML"
       ],
       "generatedAt": 1797421486780,
+      "model": "deepseek-chat"
+    },
+    "google-gemini/gemini-skills": {
+      "purpose": "为使用 Gemini API 与 SDK 的开发者提供模型和智能体交互技能。",
+      "detail": "该仓库提供面向 Gemini API、SDK 以及模型与智能体交互的技能集合，主语言为 Python。适合需要接入 Gemini 能力、构建智能体交互流程的开发者参考和使用。",
+      "tags": [
+        "Gemini",
+        "API",
+        "SDK",
+        "智能体"
+      ],
+      "generatedAt": 1797571347672,
+      "model": "deepseek-chat"
+    },
+    "commaai/openpilot": {
+      "purpose": "为车主提供开源驾驶辅助系统，升级 300 多款车型的辅助驾驶能力。",
+      "detail": "openpilot 是一个面向机器人的操作系统，目前用于升级 300 多款受支持车型的驾驶辅助系统。项目以 Python 为主要语言，属于开源项目。适合希望研究或使用开源驾驶辅助方案的车主与开发者。",
+      "tags": [
+        "驾驶辅助",
+        "机器人操作系统",
+        "开源",
+        "Python"
+      ],
+      "generatedAt": 1797571349556,
       "model": "deepseek-chat"
     }
   }
