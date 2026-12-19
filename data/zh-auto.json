@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797571349556,
+  "updatedAt": 1797657112397,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -3210,6 +3210,66 @@
         "Python"
       ],
       "generatedAt": 1797571349556,
+      "model": "deepseek-chat"
+    },
+    "Leonxlnx/cinetic": {
+      "purpose": "为需要制作发布影片和动效的设计与开发团队提供代码化方案。",
+      "detail": "该项目用代码生成电影感的发布影片与动效设计，由编码代理来主导创作过程。主语言为 TypeScript，适合希望通过代码而非手工剪辑来产出动效内容的开发者与设计人员。",
+      "tags": [
+        "TypeScript",
+        "动效设计",
+        "代码生成",
+        "发布影片"
+      ],
+      "generatedAt": 1797657109078,
+      "model": "deepseek-chat"
+    },
+    "unitycatalog/unitycatalog": {
+      "purpose": "为数据与 AI 团队提供开放的多模态目录，统一管理数据资产。",
+      "detail": "Unity Catalog 是一个开放的多模态目录，用于统一管理数据与 AI 相关资产。项目以 Java 为主要实现语言，面向需要跨数据与 AI 场景进行目录管理的开发者和平台团队。",
+      "tags": [
+        "数据目录",
+        "多模态",
+        "Java",
+        "AI"
+      ],
+      "generatedAt": 1797657109906,
+      "model": "deepseek-chat"
+    },
+    "fastrepl/anarlog": {
+      "purpose": "为需要私密会议记录的用户提供本地优先的 AI 记事本。",
+      "detail": "这是一个开源、本地优先的 AI 记事本，面向希望记录私密会议内容的用户。它不依赖会议机器人，数据保存在本地 SQLite 中，并支持自带 API 密钥。项目使用 Rust 与 GPUI 原生实现，可作为 Granola 的替代方案。",
+      "tags": [
+        "会议记录",
+        "本地优先",
+        "AI 记事本",
+        "Rust"
+      ],
+      "generatedAt": 1797657110762,
+      "model": "deepseek-chat"
+    },
+    "NVIDIA/physicsnemo": {
+      "purpose": "为物理 AI 研究者提供建模、训练与部署的开源框架。",
+      "detail": "PhysicsNeMo 是 NVIDIA 开源的 Physics-AI 框架，面向物理信息神经网络等模型的研发与落地。它覆盖研究、实现、训练和部署环节，适合从事科学计算与物理仿真的研究人员和工程师使用。",
+      "tags": [
+        "物理AI",
+        "深度学习",
+        "科学计算",
+        "开源框架"
+      ],
+      "generatedAt": 1797657111580,
+      "model": "deepseek-chat"
+    },
+    "Ray-lea/Argus": {
+      "purpose": "为 Windows 用户提供现代任务管理器，查看和管理进程。",
+      "detail": "这是一个用 Rust 和 GPUI Kit 构建的 Windows 任务管理器。仓库描述称其为现代任务管理器，但未提供更多功能细节。适合关注 Windows 进程管理工具、偏好 Rust 技术栈的用户。",
+      "tags": [
+        "Windows",
+        "任务管理器",
+        "Rust",
+        "GPUI"
+      ],
+      "generatedAt": 1797657112397,
       "model": "deepseek-chat"
     }
   }
