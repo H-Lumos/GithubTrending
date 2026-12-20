@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797657112397,
+  "updatedAt": 1797742778270,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -3270,6 +3270,90 @@
         "GPUI"
       ],
       "generatedAt": 1797657112397,
+      "model": "deepseek-chat"
+    },
+    "google/GNM": {
+      "purpose": "为需要参数化人体模型与感知栈的研究者提供开放生态，首推头部模型。",
+      "detail": "GNM 是一个开放的参数化人体模型与感知栈生态，当前以 GNM Head 为起点。仓库使用 Python 实现，面向从事人体建模、头部建模及相关感知研究的人员。",
+      "tags": [
+        "参数化人体模型",
+        "头部建模",
+        "感知栈",
+        "Python"
+      ],
+      "generatedAt": 1797742773420,
+      "model": "deepseek-chat"
+    },
+    "HiveForensics-AI/knolo-core": {
+      "purpose": "为 AI 智能体提供知识共享框架，让它们打包、校验并复用彼此的知识。",
+      "detail": "这是一个开放框架，用于把知识打包成可移植、可校验的 Knowledge Image，通过摘要固定版本，并经由 MCP 在本地挂载，从而证明实际使用了哪些知识。它强调本地优先与确定性，不依赖向量数据库。适合需要让多个 AI 智能体共享知识并追溯来源的开发者。",
+      "tags": [
+        "AI 智能体",
+        "知识共享",
+        "MCP",
+        "本地优先"
+      ],
+      "generatedAt": 1797742774231,
+      "model": "deepseek-chat"
+    },
+    "antirez/ds4": {
+      "purpose": "为想在本地运行 DeepSeek 4 Flash 与 PRO 的开发者提供推理引擎。",
+      "detail": "这是一个用 C 编写的本地推理引擎，支持 Metal、CUDA 和 ROCm 后端。它面向希望在本地硬件上运行 DeepSeek 4 Flash 和 PRO 模型的开发者，覆盖 Apple 芯片与 NVIDIA、AMD 显卡环境。",
+      "tags": [
+        "本地推理",
+        "DeepSeek",
+        "CUDA",
+        "Metal"
+      ],
+      "generatedAt": 1797742774922,
+      "model": "deepseek-chat"
+    },
+    "0x4m4/hexstrike-ai": {
+      "purpose": "让 AI 代理自主调用安全工具，完成自动化渗透测试与漏洞发现。",
+      "detail": "这是一个 MCP 服务器，把 Claude、GPT、Copilot 等 AI 代理与 150 多个真实安全工具连接起来。可用于自动化渗透测试、漏洞发现、漏洞赏金流程和安全研究，让大模型直接执行攻击性安全操作。适合安全研究人员和渗透测试人员使用。",
+      "tags": [
+        "MCP",
+        "安全工具",
+        "渗透测试",
+        "AI代理"
+      ],
+      "generatedAt": 1797742775818,
+      "model": "deepseek-chat"
+    },
+    "seemoo-lab/openhaystack": {
+      "purpose": "让开发者自建蓝牙追踪器，借助苹果查找网络定位个人设备。",
+      "detail": "这是一个 Swift 框架，用于通过苹果庞大的 Find My 网络追踪个人蓝牙设备，可用来构建类似 AirTag 的追踪器。仓库提供相关框架与示例，适合想自建定位方案、研究 Find My 网络机制的开发者。",
+      "tags": [
+        "Swift",
+        "蓝牙追踪",
+        "Find My",
+        "AirTag"
+      ],
+      "generatedAt": 1797742776696,
+      "model": "deepseek-chat"
+    },
+    "immich-app/immich": {
+      "purpose": "给想自托管照片视频库的用户，提供高性能管理方案。",
+      "detail": "Immich 是自托管的照片与视频管理方案，可自行部署并集中管理媒体文件。项目以 TypeScript 为主，强调高性能，适合希望掌控数据、替代云端相册服务的个人与家庭用户。",
+      "tags": [
+        "自托管",
+        "照片管理",
+        "视频管理",
+        "TypeScript"
+      ],
+      "generatedAt": 1797742777434,
+      "model": "deepseek-chat"
+    },
+    "HKUDS/Vibe-Trading": {
+      "purpose": "为个人投资者提供 AI 交易代理，辅助分析行情与制定交易决策。",
+      "detail": "这是一个面向个人用户的交易代理项目，用 Python 实现。仓库描述将其定位为「你的个人交易代理」，强调以代理方式协助交易相关任务。适合希望借助 AI 代理处理交易流程的个人投资者和开发者，具体功能需进仓库查看。",
+      "tags": [
+        "交易代理",
+        "AI Agent",
+        "Python",
+        "量化交易"
+      ],
+      "generatedAt": 1797742778270,
       "model": "deepseek-chat"
     }
   }
