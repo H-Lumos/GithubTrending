@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797742778270,
+  "updatedAt": 1797831599851,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -3354,6 +3354,42 @@
         "量化交易"
       ],
       "generatedAt": 1797742778270,
+      "model": "deepseek-chat"
+    },
+    "1jehuang/jcode": {
+      "purpose": "为需要多智能体并行开发流程的工程师提供高性能编码代理框架",
+      "detail": "这是一个用 Rust 编写的高性能编码代理运行框架，面向重度多智能体开发工作流。仓库描述强调性能与多代理场景，适合需要同时调度多个编码代理的开发者。",
+      "tags": [
+        "Rust",
+        "编码代理",
+        "多智能体",
+        "开发工具"
+      ],
+      "generatedAt": 1797831596253,
+      "model": "deepseek-chat"
+    },
+    "google-research/harness2": {
+      "purpose": "为需要让模型在开放世界任务中自主改进执行框架的研究者提供可插拔框架。",
+      "detail": "Harness² 是一个即插即用的递归智能体框架，在模型权重固定的前提下连接任务级与框架级两层递归。任务级通过对比式 Propose–Probe–Compose 步骤，在无真值反馈的情况下细化当前任务的执行框架；框架级则用已采纳的框架和证据支持的教训更新持久的改进框架。适合研究智能体框架优化与开放世界任务泛化的研究者。",
+      "tags": [
+        "智能体框架",
+        "递归优化",
+        "开放世界",
+        "Python"
+      ],
+      "generatedAt": 1797831598109,
+      "model": "deepseek-chat"
+    },
+    "openhackai/OpenHack": {
+      "purpose": "为安全测试人员提供开源渗透测试框架，用于组织与执行测试流程。",
+      "detail": "OpenHack 是一个用 TypeScript 编写的开源渗透测试框架（harness），用于承载和运行渗透测试相关任务。仓库将其定位为开源渗透测试工具，适合从事安全测试与红队工作的开发者参考或使用。当前公开信息有限，具体功能与使用方式建议查看仓库文档。",
+      "tags": [
+        "渗透测试",
+        "安全工具",
+        "TypeScript",
+        "开源"
+      ],
+      "generatedAt": 1797831599850,
       "model": "deepseek-chat"
     }
   }
