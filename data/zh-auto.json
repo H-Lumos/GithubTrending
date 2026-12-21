@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797831599851,
+  "updatedAt": 1797849221291,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -3390,6 +3390,42 @@
         "开源"
       ],
       "generatedAt": 1797831599850,
+      "model": "deepseek-chat"
+    },
+    "NVIDIA/garak": {
+      "purpose": "面向安全研究者与开发者，扫描大语言模型的安全漏洞与越狱风险。",
+      "detail": "garak 是一个针对大语言模型的漏洞扫描工具，用于检测模型在提示注入、越狱等攻击下的薄弱点。它以 Python 实现，可对模型进行自动化探测并输出结果。适合需要评估 LLM 安全性的研究人员、红队和安全工程师使用。",
+      "tags": [
+        "LLM安全",
+        "漏洞扫描",
+        "红队测试",
+        "Python"
+      ],
+      "generatedAt": 1797849219492,
+      "model": "deepseek-chat"
+    },
+    "HuskerMinion/techo5": {
+      "purpose": "为 Echo Show 5 用户提供去 Android 化、可本地运行的语音终端固件。",
+      "detail": "该项目用 Alpine Linux 替换 Echo Show 5 一代和二代的 Android 系统，移除 Alexa，使其成为本地 Home Assistant 语音卫星。设备自带触摸屏，支持设备端唤醒词、SSH 访问以及 A/B 分区空中升级。适合希望把 Echo Show 5 改造成本地智能家居语音终端的用户。",
+      "tags": [
+        "Echo Show 5",
+        "Alpine Linux",
+        "Home Assistant",
+        "固件"
+      ],
+      "generatedAt": 1797849220384,
+      "model": "deepseek-chat"
+    },
+    "deepseek-ai/3FS": {
+      "purpose": "为 AI 训练与推理场景提供高性能分布式文件系统，解决大规模数据访问瓶颈。",
+      "detail": "3FS 是面向 AI 训练和推理工作负载设计的分布式文件系统，使用 C++ 实现。它针对大规模并行读写场景优化，用于支撑训练数据的存储与访问。适合需要高吞吐分布式存储的 AI 基础设施团队参考或部署。",
+      "tags": [
+        "分布式文件系统",
+        "AI 训练",
+        "C++",
+        "高性能存储"
+      ],
+      "generatedAt": 1797849221291,
       "model": "deepseek-chat"
     }
   }
