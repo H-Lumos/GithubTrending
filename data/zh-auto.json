@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797849221291,
+  "updatedAt": 1797921813193,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -3426,6 +3426,18 @@
         "高性能存储"
       ],
       "generatedAt": 1797849221291,
+      "model": "deepseek-chat"
+    },
+    "anomalyco/rune": {
+      "purpose": "为 Rust 开发者提供原生 UI 框架，用于构建跨平台桌面界面。",
+      "detail": "Rune 是一个用 Rust 编写的原生 UI 框架，目标是让开发者以 Rust 构建桌面应用界面。仓库描述仅说明其为原生 UI 框架，未提供更多功能细节。适合关注 Rust 生态、希望用原生方式开发界面的开发者了解。",
+      "tags": [
+        "Rust",
+        "UI框架",
+        "桌面应用",
+        "原生界面"
+      ],
+      "generatedAt": 1797921813193,
       "model": "deepseek-chat"
     }
   }
