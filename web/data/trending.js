@@ -1,6 +1,6 @@
 /* 自动生成，勿手改：node scripts/snapshot.js */
 window.TRENDING = {
-  "generatedAt": 1797921807750,
+  "generatedAt": 1797934351552,
   "date": "2026-12-22",
   "source": "official-snapshot",
   "historyDays": 45,
@@ -64,8 +64,8 @@ window.TRENDING = {
         "descEn": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 53698,
-        "forks": 7727,
+        "stars": 53923,
+        "forks": 7746,
         "hot": 753,
         "hotUnit": "今日新增",
         "avatars": [
@@ -91,7 +91,7 @@ window.TRENDING = {
         "trend": [
           52359,
           53122,
-          53698
+          53923
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -110,8 +110,8 @@ window.TRENDING = {
         "descEn": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 9391,
-        "forks": 595,
+        "stars": 9720,
+        "forks": 607,
         "hot": 1926,
         "hotUnit": "今日新增",
         "avatars": [
@@ -137,7 +137,7 @@ window.TRENDING = {
           4437,
           5792,
           7770,
-          9391
+          9720
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -156,8 +156,8 @@ window.TRENDING = {
         "descEn": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 7230,
-        "forks": 632,
+        "stars": 7548,
+        "forks": 667,
         "hot": 1839,
         "hotUnit": "今日新增",
         "avatars": [
@@ -183,7 +183,7 @@ window.TRENDING = {
         "trend": [
           3388,
           5233,
-          7230
+          7548
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -202,8 +202,8 @@ window.TRENDING = {
         "descEn": "The #1 Open Source Pentest Harness",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 4361,
-        "forks": 699,
+        "stars": 4532,
+        "forks": 713,
         "hot": 1134,
         "hotUnit": "今日新增",
         "avatars": [
@@ -226,7 +226,7 @@ window.TRENDING = {
         ],
         "trend": [
           3454,
-          4361
+          4532
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -245,8 +245,8 @@ window.TRENDING = {
         "descEn": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 133567,
-        "forks": 15000,
+        "stars": 133815,
+        "forks": 15018,
         "hot": 1640,
         "hotUnit": "今日新增",
         "avatars": [
@@ -265,7 +265,6 @@ window.TRENDING = {
         "detail": "支持 646 种语言，涵盖音色克隆、音色设计、视频配音、听写、转录与有声书制作。全部在本机跑，音频不出本地，隐私和成本都可控。",
         "tags": [],
         "trend": [
-          103241,
           104088,
           105536,
           106714,
@@ -276,13 +275,13 @@ window.TRENDING = {
           110962,
           123798,
           132266,
-          133567
+          133815
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 12,
+        "trendRealPoints": 11,
         "hasZh": true,
         "zhSource": "manual"
       },
@@ -295,8 +294,8 @@ window.TRENDING = {
         "descEn": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 12766,
-        "forks": 982,
+        "stars": 12879,
+        "forks": 987,
         "hot": 793,
         "hotUnit": "今日新增",
         "avatars": [
@@ -323,7 +322,7 @@ window.TRENDING = {
           10751,
           11281,
           12093,
-          12766
+          12879
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -342,8 +341,8 @@ window.TRENDING = {
         "descEn": "\"Vibe-Trading: Your Personal Trading Agent\"",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 41918,
-        "forks": 6714,
+        "stars": 42037,
+        "forks": 6726,
         "hot": 311,
         "hotUnit": "今日新增",
         "avatars": [
@@ -368,7 +367,7 @@ window.TRENDING = {
         "trend": [
           40908,
           41208,
-          41918
+          42037
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -387,8 +386,8 @@ window.TRENDING = {
         "descEn": "the LLM vulnerability scanner",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 12094,
-        "forks": 1846,
+        "stars": 12204,
+        "forks": 1853,
         "hot": 678,
         "hotUnit": "今日新增",
         "avatars": [
@@ -413,7 +412,7 @@ window.TRENDING = {
         ],
         "trend": [
           11180,
-          12094
+          12204
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -432,8 +431,8 @@ window.TRENDING = {
         "descEn": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 5844,
-        "forks": 546,
+        "stars": 5921,
+        "forks": 548,
         "hot": 115,
         "hotUnit": "今日新增",
         "avatars": [
@@ -458,7 +457,7 @@ window.TRENDING = {
         ],
         "trend": [
           5338,
-          5844
+          5921
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -477,8 +476,8 @@ window.TRENDING = {
         "descEn": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 326434,
-        "forks": 47670,
+        "stars": 326542,
+        "forks": 47675,
         "hot": 616,
         "hotUnit": "今日新增",
         "avatars": [
@@ -501,7 +500,7 @@ window.TRENDING = {
           306014,
           306905,
           325958,
-          326434
+          326542
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -520,8 +519,8 @@ window.TRENDING = {
         "descEn": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 23536,
-        "forks": 2765,
+        "stars": 23594,
+        "forks": 2771,
         "hot": 442,
         "hotUnit": "今日新增",
         "avatars": [
@@ -546,7 +545,7 @@ window.TRENDING = {
         ],
         "trend": [
           23270,
-          23536
+          23594
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -565,8 +564,8 @@ window.TRENDING = {
         "descEn": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 1822,
-        "forks": 229,
+        "stars": 1877,
+        "forks": 230,
         "hot": 159,
         "hotUnit": "今日新增",
         "avatars": [
@@ -591,7 +590,7 @@ window.TRENDING = {
         ],
         "trend": [
           1521,
-          1822
+          1877
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -610,8 +609,8 @@ window.TRENDING = {
         "descEn": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 1271,
-        "forks": 371,
+        "stars": 1316,
+        "forks": 372,
         "hot": 471,
         "hotUnit": "今日新增",
         "avatars": [
@@ -637,7 +636,7 @@ window.TRENDING = {
         "trend": [
           569,
           1049,
-          1271
+          1316
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -656,8 +655,8 @@ window.TRENDING = {
         "descEn": "Rune: Native UI framework",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 13678,
-        "forks": 614,
+        "stars": 13821,
+        "forks": 617,
         "hot": 221,
         "hotUnit": "今日新增",
         "avatars": [
@@ -681,7 +680,7 @@ window.TRENDING = {
           "原生界面"
         ],
         "trend": [
-          13678
+          13821
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -700,8 +699,8 @@ window.TRENDING = {
         "descEn": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 11784,
-        "forks": 1272,
+        "stars": 11868,
+        "forks": 1277,
         "hot": 396,
         "hotUnit": "今日新增",
         "avatars": [
@@ -724,7 +723,7 @@ window.TRENDING = {
         ],
         "trend": [
           11316,
-          11784
+          11868
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -743,8 +742,8 @@ window.TRENDING = {
         "descEn": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 78336,
-        "forks": 60294,
+        "stars": 78488,
+        "forks": 60318,
         "hot": 137,
         "hotUnit": "今日新增",
         "avatars": [
@@ -782,7 +781,7 @@ window.TRENDING = {
           76560,
           76814,
           77795,
-          78336
+          78488
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -801,8 +800,8 @@ window.TRENDING = {
         "descEn": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 12686,
-        "forks": 1367,
+        "stars": 12811,
+        "forks": 1378,
         "hot": 505,
         "hotUnit": "今日新增",
         "avatars": [
@@ -829,7 +828,7 @@ window.TRENDING = {
           10935,
           11404,
           11917,
-          12686
+          12811
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -850,8 +849,8 @@ window.TRENDING = {
         "descEn": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 22078,
-        "forks": 3722,
+        "stars": 22206,
+        "forks": 3748,
         "hot": 8514,
         "hotUnit": "本周新增",
         "avatars": [
@@ -890,7 +889,7 @@ window.TRENDING = {
           20186,
           20726,
           21383,
-          22078
+          22206
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -909,8 +908,8 @@ window.TRENDING = {
         "descEn": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 9391,
-        "forks": 595,
+        "stars": 9720,
+        "forks": 607,
         "hot": 6203,
         "hotUnit": "本周新增",
         "avatars": [
@@ -936,7 +935,7 @@ window.TRENDING = {
           4437,
           5792,
           7770,
-          9391
+          9720
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -955,8 +954,8 @@ window.TRENDING = {
         "descEn": "OpenAI Plugins",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 12664,
-        "forks": 1484,
+        "stars": 12701,
+        "forks": 1486,
         "hot": 3891,
         "hotUnit": "本周新增",
         "avatars": [
@@ -987,7 +986,7 @@ window.TRENDING = {
           12147,
           12330,
           12540,
-          12664
+          12701
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1006,8 +1005,8 @@ window.TRENDING = {
         "descEn": "from vibe coding to agentic engineering - practice makes claude perfect",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 74919,
-        "forks": 7248,
+        "stars": 74970,
+        "forks": 7256,
         "hot": 4857,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1037,7 +1036,7 @@ window.TRENDING = {
           73855,
           74182,
           74599,
-          74919
+          74970
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1056,8 +1055,8 @@ window.TRENDING = {
         "descEn": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 23916,
-        "forks": 2341,
+        "stars": 24114,
+        "forks": 2359,
         "hot": 9060,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1091,7 +1090,7 @@ window.TRENDING = {
           20101,
           20610,
           22697,
-          23916
+          24114
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1110,8 +1109,8 @@ window.TRENDING = {
         "descEn": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 31658,
-        "forks": 1053,
+        "stars": 32027,
+        "forks": 1065,
         "hot": 11237,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1138,7 +1137,7 @@ window.TRENDING = {
           26674,
           28167,
           30211,
-          31658
+          32027
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1157,8 +1156,8 @@ window.TRENDING = {
         "descEn": "Skills for the Gemini API, SDK and model/agent interactions",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 7652,
-        "forks": 761,
+        "stars": 7681,
+        "forks": 765,
         "hot": 2247,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1186,7 +1185,7 @@ window.TRENDING = {
           6728,
           7281,
           7527,
-          7652
+          7681
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1205,8 +1204,8 @@ window.TRENDING = {
         "descEn": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 11784,
-        "forks": 1272,
+        "stars": 11868,
+        "forks": 1277,
         "hot": 830,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1229,7 +1228,7 @@ window.TRENDING = {
         ],
         "trend": [
           11316,
-          11784
+          11868
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1248,8 +1247,8 @@ window.TRENDING = {
         "descEn": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "stars": 354874,
-        "forks": 30045,
+        "stars": 355018,
+        "forks": 30055,
         "hot": 7815,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1268,7 +1267,6 @@ window.TRENDING = {
         "detail": "一组实用主义的 AI 编程技能配置，来自作者日常使用的代理目录，偏工程实践而非演示 Demo，适合直接拿来改造。",
         "tags": [],
         "trend": [
-          317088,
           317905,
           319102,
           320267,
@@ -1284,13 +1282,13 @@ window.TRENDING = {
           352421,
           353343,
           354213,
-          354874
+          355018
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 17,
+        "trendRealPoints": 16,
         "hasZh": true,
         "zhSource": "manual"
       },
@@ -1303,8 +1301,8 @@ window.TRENDING = {
         "descEn": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 23987,
-        "forks": 2009,
+        "stars": 24082,
+        "forks": 2018,
         "hot": 4335,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1343,7 +1341,7 @@ window.TRENDING = {
           22552,
           23087,
           23580,
-          23987
+          24082
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1362,8 +1360,8 @@ window.TRENDING = {
         "descEn": "The agent that grows with you",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 275296,
-        "forks": 62976,
+        "stars": 275343,
+        "forks": 62989,
         "hot": 3412,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1397,7 +1395,7 @@ window.TRENDING = {
           274368,
           274682,
           275046,
-          275296
+          275343
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1416,7 +1414,7 @@ window.TRENDING = {
         "descEn": "Minecraft 26.3 rewritten in Rust.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 15631,
+        "stars": 15656,
         "forks": 2625,
         "hot": 3261,
         "hotUnit": "本周新增",
@@ -1445,7 +1443,7 @@ window.TRENDING = {
           14562,
           15036,
           15476,
-          15631
+          15656
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1464,8 +1462,8 @@ window.TRENDING = {
         "descEn": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 12766,
-        "forks": 982,
+        "stars": 12879,
+        "forks": 987,
         "hot": 2079,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1492,7 +1490,7 @@ window.TRENDING = {
           10751,
           11281,
           12093,
-          12766
+          12879
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1513,8 +1511,8 @@ window.TRENDING = {
         "descEn": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 49018,
-        "forks": 17660,
+        "stars": 49214,
+        "forks": 17723,
         "hot": 34294,
         "hotUnit": "本月新增",
         "avatars": [
@@ -1550,7 +1548,7 @@ window.TRENDING = {
           46382,
           47095,
           48178,
-          49018
+          49214
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1569,8 +1567,8 @@ window.TRENDING = {
         "descEn": "OpenAI Plugins",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 12664,
-        "forks": 1484,
+        "stars": 12701,
+        "forks": 1486,
         "hot": 4655,
         "hotUnit": "本月新增",
         "avatars": [
@@ -1601,7 +1599,7 @@ window.TRENDING = {
           12147,
           12330,
           12540,
-          12664
+          12701
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1620,8 +1618,8 @@ window.TRENDING = {
         "descEn": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 40232,
-        "forks": 3504,
+        "stars": 40272,
+        "forks": 3506,
         "hot": 25257,
         "hotUnit": "本月新增",
         "avatars": [
@@ -1674,7 +1672,7 @@ window.TRENDING = {
           39558,
           39780,
           40055,
-          40232
+          40272
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -1693,8 +1691,8 @@ window.TRENDING = {
         "descEn": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 49546,
-        "forks": 11146,
+        "stars": 49564,
+        "forks": 11159,
         "hot": 7051,
         "hotUnit": "本月新增",
         "avatars": [
@@ -1735,7 +1733,7 @@ window.TRENDING = {
           47888,
           48213,
           49145,
-          49546
+          49564
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1754,8 +1752,8 @@ window.TRENDING = {
         "descEn": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 86580,
-        "forks": 7705,
+        "stars": 86630,
+        "forks": 7711,
         "hot": 15040,
         "hotUnit": "本月新增",
         "avatars": [
@@ -1808,7 +1806,7 @@ window.TRENDING = {
           85755,
           85980,
           86321,
-          86580
+          86630
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -1827,8 +1825,8 @@ window.TRENDING = {
         "descEn": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 203042,
-        "forks": 13170,
+        "stars": 203639,
+        "forks": 13216,
         "hot": 70792,
         "hotUnit": "本月新增",
         "avatars": [
@@ -1864,7 +1862,7 @@ window.TRENDING = {
           195303,
           197570,
           200804,
-          203042
+          203639
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1883,8 +1881,8 @@ window.TRENDING = {
         "descEn": "The best way to control Claude Code, Codex and more from any computer or phone",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 108022,
-        "forks": 17976,
+        "stars": 108197,
+        "forks": 17986,
         "hot": 39454,
         "hotUnit": "本月新增",
         "avatars": [
@@ -1932,7 +1930,7 @@ window.TRENDING = {
           105175,
           106082,
           107080,
-          108022
+          108197
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -1951,8 +1949,8 @@ window.TRENDING = {
         "descEn": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "language": "Unknown",
         "languageColor": "#8b949e",
-        "stars": 143971,
-        "forks": 15478,
+        "stars": 144062,
+        "forks": 15481,
         "hot": 15657,
         "hotUnit": "本月新增",
         "avatars": [
@@ -1992,7 +1990,7 @@ window.TRENDING = {
           142625,
           143024,
           143521,
-          143971
+          144062
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -2011,7 +2009,7 @@ window.TRENDING = {
         "descEn": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 75242,
+        "stars": 75267,
         "forks": 6796,
         "hot": 13616,
         "hotUnit": "本月新增",
@@ -2060,7 +2058,7 @@ window.TRENDING = {
           74678,
           74854,
           75087,
-          75242
+          75267
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -2079,8 +2077,8 @@ window.TRENDING = {
         "descEn": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 26998,
-        "forks": 2940,
+        "stars": 27045,
+        "forks": 2948,
         "hot": 9011,
         "hotUnit": "本月新增",
         "avatars": [
@@ -2128,7 +2126,7 @@ window.TRENDING = {
           26289,
           26513,
           26799,
-          26998
+          27045
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -2147,7 +2145,7 @@ window.TRENDING = {
         "descEn": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 18676,
+        "stars": 18693,
         "forks": 1658,
         "hot": 7539,
         "hotUnit": "本月新增",
@@ -2201,7 +2199,7 @@ window.TRENDING = {
           18456,
           18523,
           18609,
-          18676
+          18693
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -2220,8 +2218,8 @@ window.TRENDING = {
         "descEn": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 43762,
-        "forks": 2882,
+        "stars": 43804,
+        "forks": 2887,
         "hot": 9475,
         "hotUnit": "本月新增",
         "avatars": [
@@ -2253,7 +2251,7 @@ window.TRENDING = {
           42664,
           42999,
           43500,
-          43762
+          43804
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -2272,8 +2270,8 @@ window.TRENDING = {
         "descEn": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 31768,
-        "forks": 4250,
+        "stars": 31857,
+        "forks": 4259,
         "hot": 12331,
         "hotUnit": "本月新增",
         "avatars": [
@@ -2301,7 +2299,7 @@ window.TRENDING = {
           28393,
           28852,
           29263,
-          31768
+          31857
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -2320,8 +2318,8 @@ window.TRENDING = {
         "descEn": "Public repository for Agent Skills",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 210658,
-        "forks": 24596,
+        "stars": 210723,
+        "forks": 24601,
         "hot": 12731,
         "hotUnit": "本月新增",
         "avatars": [
@@ -2374,7 +2372,7 @@ window.TRENDING = {
           209648,
           210012,
           210390,
-          210658
+          210723
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -2393,8 +2391,8 @@ window.TRENDING = {
         "descEn": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 12686,
-        "forks": 1367,
+        "stars": 12811,
+        "forks": 1378,
         "hot": 4143,
         "hotUnit": "本月新增",
         "avatars": [
@@ -2421,7 +2419,7 @@ window.TRENDING = {
           10935,
           11404,
           11917,
-          12686
+          12811
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -2440,8 +2438,8 @@ window.TRENDING = {
         "descEn": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "stars": 341975,
-        "forks": 30308,
+        "stars": 342059,
+        "forks": 30315,
         "hot": 21084,
         "hotUnit": "本月新增",
         "avatars": [
@@ -2494,7 +2492,7 @@ window.TRENDING = {
           340612,
           341037,
           341538,
-          341975
+          342059
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -2513,8 +2511,8 @@ window.TRENDING = {
         "descEn": "Truly independent web browser",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 72626,
-        "forks": 3501,
+        "stars": 72641,
+        "forks": 3503,
         "hot": 5655,
         "hotUnit": "本月新增",
         "avatars": [
@@ -2554,7 +2552,7 @@ window.TRENDING = {
           72264,
           72399,
           72532,
-          72626
+          72641
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -2573,8 +2571,8 @@ window.TRENDING = {
         "descEn": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 18446,
-        "forks": 1388,
+        "stars": 18477,
+        "forks": 1392,
         "hot": 9265,
         "hotUnit": "本月新增",
         "avatars": [
@@ -2627,7 +2625,7 @@ window.TRENDING = {
           17778,
           17985,
           18245,
-          18446
+          18477
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -2639,6 +2637,6 @@ window.TRENDING = {
       }
     ]
   },
-  "zhMissing": 1,
-  "zhAi": 1
+  "zhMissing": 0,
+  "zhAi": 0
 };
