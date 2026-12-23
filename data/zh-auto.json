@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797921813193,
+  "updatedAt": 1798005600094,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -3438,6 +3438,78 @@
         "原生界面"
       ],
       "generatedAt": 1797921813193,
+      "model": "deepseek-chat"
+    },
+    "NVIDIA/NOCA": {
+      "purpose": "为需要自动化操作隔离机器的开发者提供桌面、浏览器与终端工作流代理。",
+      "detail": "NOCA 是 NVIDIA 开源的计算机使用代理，附带命令行工具，可在隔离的目标机器上执行桌面、浏览器和终端操作。项目以 Python 实现，适合需要构建或测试计算机操作代理的研究者与开发者。",
+      "tags": [
+        "计算机使用代理",
+        "自动化",
+        "CLI",
+        "Python"
+      ],
+      "generatedAt": 1798005592540,
+      "model": "deepseek-chat"
+    },
+    "twbs/bootstrap": {
+      "purpose": "面向网页开发者，提供响应式、移动优先的前端框架。",
+      "detail": "Bootstrap 是用于开发响应式、移动优先网页项目的 HTML、CSS 和 JavaScript 框架。它提供现成的组件与样式基础，帮助开发者快速搭建界面。适合需要统一前端风格、减少重复样式工作的 Web 开发者。",
+      "tags": [
+        "前端框架",
+        "响应式设计",
+        "CSS",
+        "JavaScript"
+      ],
+      "generatedAt": 1798005594028,
+      "model": "deepseek-chat"
+    },
+    "earendil-works/pi": {
+      "purpose": "为开发者提供统一 LLM 接口、代理循环与终端界面的 AI 代理工具包。",
+      "detail": "这是一个 TypeScript 编写的 AI 代理工具包，包含统一的 LLM API、代理循环、TUI 以及编码代理命令行工具。它适合需要构建或使用 AI 代理的开发者，可借助统一接口接入不同模型并运行代理任务。",
+      "tags": [
+        "AI Agent",
+        "LLM",
+        "TypeScript",
+        "CLI"
+      ],
+      "generatedAt": 1798005595510,
+      "model": "deepseek-chat"
+    },
+    "Jakubantalik/transitions.dev": {
+      "purpose": "为前端开发者提供可直接使用的界面动效库，解决过渡效果制作成本高的问题。",
+      "detail": "这是一个包含 43 个以上精心制作的过渡效果的 UI 动效库，以 HTML 为主要语言实现。它同时提供一个可融入现有工作流的技能（skill），便于在开发中直接调用这些动效。适合需要快速为界面添加过渡动画的前端开发者。",
+      "tags": [
+        "UI动效",
+        "过渡动画",
+        "前端开发",
+        "HTML"
+      ],
+      "generatedAt": 1798005597195,
+      "model": "deepseek-chat"
+    },
+    "vitejs/vite": {
+      "purpose": "为前端开发者提供快速构建与开发服务器，解决项目启动和打包慢的问题。",
+      "detail": "Vite 是面向现代前端项目的构建工具，提供开发服务器与生产打包能力。它基于原生 ES 模块实现按需编译，启动和热更新较快。适合使用 Vue、React 等框架的 Web 开发者。",
+      "tags": [
+        "前端构建",
+        "开发服务器",
+        "TypeScript",
+        "Vite"
+      ],
+      "generatedAt": 1798005598748,
+      "model": "deepseek-chat"
+    },
+    "hacksider/Deep-Live-Cam": {
+      "purpose": "面向需要实时换脸或视频深度伪造的用户，仅用一张图片即可完成。",
+      "detail": "该项目用 Python 实现实时换脸，并支持一键生成视频深度伪造，只需提供单张人脸图片。适合对实时换脸演示和视频合成感兴趣的用户，使用时需注意相关法律与伦理约束。",
+      "tags": [
+        "换脸",
+        "深度伪造",
+        "实时视频",
+        "Python"
+      ],
+      "generatedAt": 1798005600094,
       "model": "deepseek-chat"
     }
   }
