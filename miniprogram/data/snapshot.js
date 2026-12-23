@@ -1,6 +1,6 @@
 /* 自动生成，勿手改：node scripts/snapshot.js */
 module.exports = {
-  "generatedAt": 1798005587395,
+  "generatedAt": 1798019918337,
   "date": "2026-12-23",
   "source": "official-snapshot",
   "historyDays": 45,
@@ -64,8 +64,8 @@ module.exports = {
         "descEn": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 9404,
-        "forks": 809,
+        "stars": 9876,
+        "forks": 833,
         "hot": 2518,
         "hotUnit": "今日新增",
         "avatars": [
@@ -89,7 +89,7 @@ module.exports = {
           "Python"
         ],
         "trend": [
-          9404
+          9876
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -108,8 +108,8 @@ module.exports = {
         "descEn": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 8436,
-        "forks": 763,
+        "stars": 8631,
+        "forks": 777,
         "hot": 2312,
         "hotUnit": "今日新增",
         "avatars": [
@@ -136,7 +136,7 @@ module.exports = {
           3388,
           5233,
           7548,
-          8436
+          8631
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -155,8 +155,8 @@ module.exports = {
         "descEn": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 12255,
-        "forks": 1295,
+        "stars": 12356,
+        "forks": 1303,
         "hot": 568,
         "hotUnit": "今日新增",
         "avatars": [
@@ -180,7 +180,7 @@ module.exports = {
         "trend": [
           11316,
           11868,
-          12255
+          12356
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -199,8 +199,8 @@ module.exports = {
         "descEn": "Agent Skills for Google products and technologies",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 26825,
-        "forks": 2234,
+        "stars": 26933,
+        "forks": 2244,
         "hot": 117,
         "hotUnit": "今日新增",
         "avatars": [
@@ -224,16 +224,15 @@ module.exports = {
           "智能体"
         ],
         "trend": [
-          23511,
           23851,
           23998,
-          26825
+          26933
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": null,
         "isNew": true,
-        "trendRealPoints": 4,
+        "trendRealPoints": 3,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -246,8 +245,8 @@ module.exports = {
         "descEn": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 54323,
-        "forks": 7783,
+        "stars": 54446,
+        "forks": 7793,
         "hot": 828,
         "hotUnit": "今日新增",
         "avatars": [
@@ -274,7 +273,7 @@ module.exports = {
           52359,
           53122,
           53923,
-          54323
+          54446
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -293,8 +292,8 @@ module.exports = {
         "descEn": "\"Vibe-Trading: Your Personal Trading Agent\"",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 42619,
-        "forks": 6762,
+        "stars": 42765,
+        "forks": 6772,
         "hot": 838,
         "hotUnit": "今日新增",
         "avatars": [
@@ -320,7 +319,7 @@ module.exports = {
           40908,
           41208,
           42037,
-          42619
+          42765
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -339,8 +338,8 @@ module.exports = {
         "descEn": "the LLM vulnerability scanner",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 12631,
-        "forks": 1883,
+        "stars": 12702,
+        "forks": 1888,
         "hot": 1025,
         "hotUnit": "今日新增",
         "avatars": [
@@ -366,7 +365,7 @@ module.exports = {
         "trend": [
           11180,
           12204,
-          12631
+          12702
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -385,8 +384,8 @@ module.exports = {
         "descEn": "",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 32611,
-        "forks": 3218,
+        "stars": 32740,
+        "forks": 3221,
         "hot": 510,
         "hotUnit": "今日新增",
         "avatars": [
@@ -410,7 +409,7 @@ module.exports = {
           "Python"
         ],
         "trend": [
-          32611
+          32740
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -429,8 +428,8 @@ module.exports = {
         "descEn": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 60103,
-        "forks": 4658,
+        "stars": 60177,
+        "forks": 4663,
         "hot": 63,
         "hotUnit": "今日新增",
         "avatars": [
@@ -476,7 +475,7 @@ module.exports = {
           57892,
           57915,
           58095,
-          60103
+          60177
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -495,8 +494,8 @@ module.exports = {
         "descEn": "The #1 Open Source Pentest Harness",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 5184,
-        "forks": 801,
+        "stars": 5340,
+        "forks": 812,
         "hot": 1089,
         "hotUnit": "今日新增",
         "avatars": [
@@ -520,7 +519,7 @@ module.exports = {
         "trend": [
           3454,
           4532,
-          5184
+          5340
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -539,8 +538,8 @@ module.exports = {
         "descEn": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 13277,
-        "forks": 1399,
+        "stars": 13378,
+        "forks": 1403,
         "hot": 920,
         "hotUnit": "今日新增",
         "avatars": [
@@ -568,7 +567,7 @@ module.exports = {
           11404,
           11917,
           12811,
-          13277
+          13378
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -587,7 +586,7 @@ module.exports = {
         "descEn": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 23801,
+        "stars": 23841,
         "forks": 2782,
         "hot": 338,
         "hotUnit": "今日新增",
@@ -614,7 +613,7 @@ module.exports = {
         "trend": [
           23270,
           23594,
-          23801
+          23841
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -633,8 +632,8 @@ module.exports = {
         "descEn": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 175473,
-        "forks": 78585,
+        "stars": 175518,
+        "forks": 78588,
         "hot": 22,
         "hotUnit": "今日新增",
         "avatars": [
@@ -658,7 +657,7 @@ module.exports = {
           "JavaScript"
         ],
         "trend": [
-          175473
+          175518
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -677,8 +676,8 @@ module.exports = {
         "descEn": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 167614,
-        "forks": 17531,
+        "stars": 167835,
+        "forks": 17547,
         "hot": 432,
         "hotUnit": "今日新增",
         "avatars": [
@@ -703,7 +702,7 @@ module.exports = {
         ],
         "trend": [
           160219,
-          167614
+          167835
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -722,8 +721,8 @@ module.exports = {
         "descEn": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 13390,
-        "forks": 1013,
+        "stars": 13496,
+        "forks": 1016,
         "hot": 802,
         "hotUnit": "今日新增",
         "avatars": [
@@ -751,7 +750,7 @@ module.exports = {
           11281,
           12093,
           12879,
-          13390
+          13496
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -770,8 +769,8 @@ module.exports = {
         "descEn": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 128642,
-        "forks": 16729,
+        "stars": 128746,
+        "forks": 16739,
         "hot": 321,
         "hotUnit": "今日新增",
         "avatars": [
@@ -795,7 +794,7 @@ module.exports = {
           "CLI"
         ],
         "trend": [
-          128642
+          128746
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -814,8 +813,8 @@ module.exports = {
         "descEn": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 7590,
-        "forks": 359,
+        "stars": 7669,
+        "forks": 360,
         "hot": 127,
         "hotUnit": "今日新增",
         "avatars": [
@@ -837,7 +836,7 @@ module.exports = {
           "HTML"
         ],
         "trend": [
-          7590
+          7669
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -856,8 +855,8 @@ module.exports = {
         "descEn": "Next generation frontend tooling. It's fast!",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 84858,
-        "forks": 9339,
+        "stars": 84900,
+        "forks": 9340,
         "hot": 42,
         "hotUnit": "今日新增",
         "avatars": [
@@ -881,7 +880,7 @@ module.exports = {
           "Vite"
         ],
         "trend": [
-          84858
+          84900
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -900,8 +899,8 @@ module.exports = {
         "descEn": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 10737,
-        "forks": 664,
+        "stars": 10979,
+        "forks": 679,
         "hot": 1949,
         "hotUnit": "今日新增",
         "avatars": [
@@ -928,7 +927,7 @@ module.exports = {
           5792,
           7770,
           9720,
-          10737
+          10979
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -947,8 +946,8 @@ module.exports = {
         "descEn": "real time face swap and one-click video deepfake with only a single image",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 100879,
-        "forks": 14760,
+        "stars": 101090,
+        "forks": 14782,
         "hot": 417,
         "hotUnit": "今日新增",
         "avatars": [
@@ -972,7 +971,7 @@ module.exports = {
           "Python"
         ],
         "trend": [
-          100879
+          101090
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -993,8 +992,8 @@ module.exports = {
         "descEn": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 10737,
-        "forks": 664,
+        "stars": 10979,
+        "forks": 679,
         "hot": 8028,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1021,7 +1020,7 @@ module.exports = {
           5792,
           7770,
           9720,
-          10737
+          10979
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1040,8 +1039,8 @@ module.exports = {
         "descEn": "OpenAI Plugins",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 12835,
-        "forks": 1500,
+        "stars": 12861,
+        "forks": 1502,
         "hot": 3920,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1073,7 +1072,7 @@ module.exports = {
           12330,
           12540,
           12701,
-          12835
+          12861
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1092,8 +1091,8 @@ module.exports = {
         "descEn": "from vibe coding to agentic engineering - practice makes claude perfect",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 75239,
-        "forks": 7287,
+        "stars": 75286,
+        "forks": 7288,
         "hot": 5211,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1124,7 +1123,7 @@ module.exports = {
           74182,
           74599,
           74970,
-          75239
+          75286
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1143,8 +1142,8 @@ module.exports = {
         "descEn": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 22764,
-        "forks": 3862,
+        "stars": 22848,
+        "forks": 3885,
         "hot": 7614,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1184,7 +1183,7 @@ module.exports = {
           20726,
           21383,
           22206,
-          22764
+          22848
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1203,8 +1202,8 @@ module.exports = {
         "descEn": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 12255,
-        "forks": 1295,
+        "stars": 12356,
+        "forks": 1303,
         "hot": 1383,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1228,7 +1227,7 @@ module.exports = {
         "trend": [
           11316,
           11868,
-          12255
+          12356
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1247,8 +1246,8 @@ module.exports = {
         "descEn": "A fast, native Microsoft Teams chat client.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 3791,
-        "forks": 410,
+        "stars": 3805,
+        "forks": 414,
         "hot": 2253,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1276,7 +1275,7 @@ module.exports = {
           2327,
           2828,
           3165,
-          3791
+          3805
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1295,8 +1294,8 @@ module.exports = {
         "descEn": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 33299,
-        "forks": 1097,
+        "stars": 33658,
+        "forks": 1109,
         "hot": 11708,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1324,7 +1323,7 @@ module.exports = {
           28167,
           30211,
           32027,
-          33299
+          33658
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1343,7 +1342,7 @@ module.exports = {
         "descEn": "Skills for the Gemini API, SDK and model/agent interactions",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 7801,
+        "stars": 7825,
         "forks": 774,
         "hot": 2379,
         "hotUnit": "本周新增",
@@ -1373,7 +1372,7 @@ module.exports = {
           7281,
           7527,
           7681,
-          7801
+          7825
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1392,8 +1391,8 @@ module.exports = {
         "descEn": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 24529,
-        "forks": 2387,
+        "stars": 24688,
+        "forks": 2400,
         "hot": 7768,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1428,7 +1427,7 @@ module.exports = {
           20610,
           22697,
           24114,
-          24529
+          24688
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1447,8 +1446,8 @@ module.exports = {
         "descEn": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 13390,
-        "forks": 1013,
+        "stars": 13496,
+        "forks": 1016,
         "hot": 2823,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1476,7 +1475,7 @@ module.exports = {
           11281,
           12093,
           12879,
-          13390
+          13496
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1495,8 +1494,8 @@ module.exports = {
         "descEn": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "stars": 355632,
-        "forks": 30121,
+        "stars": 355790,
+        "forks": 30132,
         "hot": 7707,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1515,7 +1514,6 @@ module.exports = {
         "detail": "一组实用主义的 AI 编程技能配置，来自作者日常使用的代理目录，偏工程实践而非演示 Demo，适合直接拿来改造。",
         "tags": [],
         "trend": [
-          317905,
           319102,
           320267,
           321452,
@@ -1531,13 +1529,13 @@ module.exports = {
           353343,
           354213,
           355018,
-          355632
+          355790
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": -2,
         "isNew": false,
-        "trendRealPoints": 17,
+        "trendRealPoints": 16,
         "hasZh": true,
         "zhSource": "manual"
       },
@@ -1550,8 +1548,8 @@ module.exports = {
         "descEn": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 66587,
-        "forks": 11692,
+        "stars": 66609,
+        "forks": 11696,
         "hot": 2160,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1578,7 +1576,7 @@ module.exports = {
           65585,
           65954,
           66304,
-          66587
+          66609
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1597,8 +1595,8 @@ module.exports = {
         "descEn": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 54323,
-        "forks": 7783,
+        "stars": 54446,
+        "forks": 7793,
         "hot": 2515,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1625,7 +1623,7 @@ module.exports = {
           52359,
           53122,
           53923,
-          54323
+          54446
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1644,8 +1642,8 @@ module.exports = {
         "descEn": "Minecraft 26.3 rewritten in Rust.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 15819,
-        "forks": 2634,
+        "stars": 15855,
+        "forks": 2636,
         "hot": 2217,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1674,7 +1672,7 @@ module.exports = {
           15036,
           15476,
           15656,
-          15819
+          15855
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1693,8 +1691,8 @@ module.exports = {
         "descEn": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 16465,
-        "forks": 3362,
+        "stars": 16485,
+        "forks": 3365,
         "hot": 1867,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1716,7 +1714,7 @@ module.exports = {
         ],
         "trend": [
           15943,
-          16465
+          16485
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1735,8 +1733,8 @@ module.exports = {
         "descEn": "\"Vibe-Trading: Your Personal Trading Agent\"",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 42619,
-        "forks": 6762,
+        "stars": 42765,
+        "forks": 6772,
         "hot": 2103,
         "hotUnit": "本周新增",
         "avatars": [
@@ -1762,7 +1760,7 @@ module.exports = {
           40908,
           41208,
           42037,
-          42619
+          42765
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1783,8 +1781,8 @@ module.exports = {
         "descEn": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 50053,
-        "forks": 18054,
+        "stars": 50265,
+        "forks": 18138,
         "hot": 34089,
         "hotUnit": "本月新增",
         "avatars": [
@@ -1821,7 +1819,7 @@ module.exports = {
           47095,
           48178,
           49214,
-          50053
+          50265
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1840,8 +1838,8 @@ module.exports = {
         "descEn": "OpenAI Plugins",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 12835,
-        "forks": 1500,
+        "stars": 12861,
+        "forks": 1502,
         "hot": 4790,
         "hotUnit": "本月新增",
         "avatars": [
@@ -1873,7 +1871,7 @@ module.exports = {
           12330,
           12540,
           12701,
-          12835
+          12861
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -1892,8 +1890,8 @@ module.exports = {
         "descEn": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 40458,
-        "forks": 3515,
+        "stars": 40479,
+        "forks": 3517,
         "hot": 23986,
         "hotUnit": "本月新增",
         "avatars": [
@@ -1946,7 +1944,7 @@ module.exports = {
           39780,
           40055,
           40272,
-          40458
+          40479
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -1965,8 +1963,8 @@ module.exports = {
         "descEn": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 49657,
-        "forks": 11217,
+        "stars": 49675,
+        "forks": 11227,
         "hot": 7277,
         "hotUnit": "本月新增",
         "avatars": [
@@ -2008,7 +2006,7 @@ module.exports = {
           48213,
           49145,
           49564,
-          49657
+          49675
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -2027,8 +2025,8 @@ module.exports = {
         "descEn": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 205759,
-        "forks": 13352,
+        "stars": 206494,
+        "forks": 13410,
         "hot": 72467,
         "hotUnit": "本月新增",
         "avatars": [
@@ -2065,7 +2063,7 @@ module.exports = {
           197570,
           200804,
           203639,
-          205759
+          206494
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -2084,8 +2082,8 @@ module.exports = {
         "descEn": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 86892,
-        "forks": 7743,
+        "stars": 86938,
+        "forks": 7746,
         "hot": 14720,
         "hotUnit": "本月新增",
         "avatars": [
@@ -2138,7 +2136,7 @@ module.exports = {
           85980,
           86321,
           86630,
-          86892
+          86938
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -2157,8 +2155,8 @@ module.exports = {
         "descEn": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "language": "Unknown",
         "languageColor": "#8b949e",
-        "stars": 144539,
-        "forks": 15520,
+        "stars": 144640,
+        "forks": 15525,
         "hot": 16063,
         "hotUnit": "本月新增",
         "avatars": [
@@ -2199,7 +2197,7 @@ module.exports = {
           143024,
           143521,
           144062,
-          144539
+          144640
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -2218,8 +2216,8 @@ module.exports = {
         "descEn": "The best way to control Claude Code, Codex and more from any computer or phone",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 109057,
-        "forks": 18103,
+        "stars": 109247,
+        "forks": 18126,
         "hot": 38900,
         "hotUnit": "本月新增",
         "avatars": [
@@ -2267,7 +2265,7 @@ module.exports = {
           106082,
           107080,
           108197,
-          109057
+          109247
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -2286,8 +2284,8 @@ module.exports = {
         "descEn": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 43990,
-        "forks": 2895,
+        "stars": 44034,
+        "forks": 2897,
         "hot": 9706,
         "hotUnit": "本月新增",
         "avatars": [
@@ -2320,7 +2318,7 @@ module.exports = {
           42999,
           43500,
           43804,
-          43990
+          44034
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -2339,8 +2337,8 @@ module.exports = {
         "descEn": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 27221,
-        "forks": 2971,
+        "stars": 27270,
+        "forks": 2977,
         "hot": 8970,
         "hotUnit": "本月新增",
         "avatars": [
@@ -2388,7 +2386,7 @@ module.exports = {
           26513,
           26799,
           27045,
-          27221
+          27270
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -2407,8 +2405,8 @@ module.exports = {
         "descEn": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 13277,
-        "forks": 1399,
+        "stars": 13378,
+        "forks": 1403,
         "hot": 4888,
         "hotUnit": "本月新增",
         "avatars": [
@@ -2436,7 +2434,7 @@ module.exports = {
           11404,
           11917,
           12811,
-          13277
+          13378
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -2455,8 +2453,8 @@ module.exports = {
         "descEn": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 75406,
-        "forks": 6810,
+        "stars": 75445,
+        "forks": 6812,
         "hot": 13189,
         "hotUnit": "本月新增",
         "avatars": [
@@ -2504,7 +2502,7 @@ module.exports = {
           74854,
           75087,
           75267,
-          75406
+          75445
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -2523,8 +2521,8 @@ module.exports = {
         "descEn": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 18774,
-        "forks": 1662,
+        "stars": 18790,
+        "forks": 1663,
         "hot": 7174,
         "hotUnit": "本月新增",
         "avatars": [
@@ -2577,7 +2575,7 @@ module.exports = {
           18523,
           18609,
           18693,
-          18774
+          18790
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -2596,8 +2594,8 @@ module.exports = {
         "descEn": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 32216,
-        "forks": 4285,
+        "stars": 32309,
+        "forks": 4297,
         "hot": 12372,
         "hotUnit": "本月新增",
         "avatars": [
@@ -2626,7 +2624,7 @@ module.exports = {
           28852,
           29263,
           31857,
-          32216
+          32309
         ],
         "trendEstimated": true,
         "prevRank": null,
@@ -2645,8 +2643,8 @@ module.exports = {
         "descEn": "Public repository for Agent Skills",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 211023,
-        "forks": 24632,
+        "stars": 211079,
+        "forks": 24641,
         "hot": 12610,
         "hotUnit": "本月新增",
         "avatars": [
@@ -2699,7 +2697,7 @@ module.exports = {
           210012,
           210390,
           210723,
-          211023
+          211079
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -2718,8 +2716,8 @@ module.exports = {
         "descEn": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "stars": 342494,
-        "forks": 30338,
+        "stars": 342593,
+        "forks": 30344,
         "hot": 20925,
         "hotUnit": "本月新增",
         "avatars": [
@@ -2772,7 +2770,7 @@ module.exports = {
           341037,
           341538,
           342059,
-          342494
+          342593
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -2791,8 +2789,8 @@ module.exports = {
         "descEn": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 112371,
-        "forks": 10561,
+        "stars": 112493,
+        "forks": 10580,
         "hot": 24312,
         "hotUnit": "本月新增",
         "avatars": [
@@ -2840,7 +2838,7 @@ module.exports = {
           106616,
           107966,
           109275,
-          112371
+          112493
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -2852,6 +2850,6 @@ module.exports = {
       }
     ]
   },
-  "zhMissing": 6,
-  "zhAi": 6
+  "zhMissing": 0,
+  "zhAi": 0
 };
