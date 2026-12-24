@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798005600094,
+  "updatedAt": 1798092226408,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -3510,6 +3510,150 @@
         "Python"
       ],
       "generatedAt": 1798005600094,
+      "model": "deepseek-chat"
+    },
+    "mlflow/mlflow": {
+      "purpose": "为团队提供开源 AI 工程平台，调试、评估和监控 LLM 与机器学习应用。",
+      "detail": "MLflow 面向使用智能体、大语言模型和传统机器学习模型的团队，覆盖调试、评估、监控与优化生产级 AI 应用的流程。它同时提供成本控制以及模型和数据访问管理能力，适合不同规模的团队使用。",
+      "tags": [
+        "机器学习",
+        "LLM",
+        "模型监控",
+        "开源"
+      ],
+      "generatedAt": 1798092214680,
+      "model": "deepseek-chat"
+    },
+    "pydantic/pydantic": {
+      "purpose": "为 Python 开发者提供基于类型提示的数据校验与解析工具。",
+      "detail": "Pydantic 利用 Python 类型注解定义数据结构，并在运行时校验和解析输入数据。它常用于 API 请求体、配置文件和环境变量的解析与验证，也适合需要强类型数据模型的 Python 项目。",
+      "tags": [
+        "Python",
+        "数据校验",
+        "类型提示",
+        "数据解析"
+      ],
+      "generatedAt": 1798092215466,
+      "model": "deepseek-chat"
+    },
+    "apache/kafka": {
+      "purpose": "面向需要构建实时数据管道的开发者，提供分布式事件流平台。",
+      "detail": "Apache Kafka 是一个分布式事件流平台，用于发布、订阅和存储事件流。它支持高吞吐的消息传递与持久化日志，可作为数据管道和流处理系统的基础设施。适合需要解耦服务、构建实时数据管道的后端与数据工程团队。",
+      "tags": [
+        "分布式",
+        "事件流",
+        "消息队列",
+        "Java"
+      ],
+      "generatedAt": 1798092216366,
+      "model": "deepseek-chat"
+    },
+    "golang/go": {
+      "purpose": "面向需要构建高并发、可维护服务端程序的开发者，提供 Go 语言工具链与标准库。",
+      "detail": "这是 Go 编程语言的官方仓库，包含编译器、运行时、标准库及配套工具。项目以简洁语法、内置并发支持和快速编译为特点，适合开发网络服务、命令行工具与系统软件。仓库同时是语言规范与工具链演进的协作场所。",
+      "tags": [
+        "Go",
+        "编程语言",
+        "编译器",
+        "标准库"
+      ],
+      "generatedAt": 1798092217569,
+      "model": "deepseek-chat"
+    },
+    "dmlc/xgboost": {
+      "purpose": "为数据科学家和工程师提供可扩展的梯度提升树库，用于分类与回归建模。",
+      "detail": "XGBoost 是梯度提升树（GBDT/GBRT/GBM）实现，提供 Python、R、Java、Scala、C 等接口。支持单机以及 Hadoop、Spark、Dask、Flink、DataFlow 等分布式环境运行。适合需要在大规模数据上训练高性能树模型的机器学习从业者。",
+      "tags": [
+        "机器学习",
+        "梯度提升树",
+        "分布式计算",
+        "C++"
+      ],
+      "generatedAt": 1798092218475,
+      "model": "deepseek-chat"
+    },
+    "electron/electron": {
+      "purpose": "帮助开发者用网页技术构建跨平台桌面应用",
+      "detail": "Electron 是一个基于 C++ 的框架，允许使用 JavaScript、HTML 和 CSS 开发跨平台桌面应用。它把网页技术栈与桌面能力结合，适合希望复用前端技能构建桌面软件的开发者。",
+      "tags": [
+        "Electron",
+        "跨平台",
+        "桌面应用",
+        "JavaScript"
+      ],
+      "generatedAt": 1798092219364,
+      "model": "deepseek-chat"
+    },
+    "eslint/eslint": {
+      "purpose": "帮助 JavaScript 开发者发现并修复代码中的问题。",
+      "detail": "ESLint 是一个可插拔的 JavaScript 代码检查工具，用于在开发过程中发现并修复代码问题。它支持通过规则配置和插件扩展检查能力，适合需要统一代码风格与质量约束的 JavaScript 项目。",
+      "tags": [
+        "JavaScript",
+        "代码检查",
+        "静态分析",
+        "Lint"
+      ],
+      "generatedAt": 1798092220855,
+      "model": "deepseek-chat"
+    },
+    "gohugoio/hugo": {
+      "purpose": "给需要快速构建静态网站的开发者，提供高性能网站生成框架。",
+      "detail": "Hugo 是用 Go 编写的静态网站生成框架，官方定位为构建网站最快的框架。它适合搭建博客、文档站和内容型网站，强调构建速度与简洁的配置方式。仓库主语言为 Go，便于开发者阅读和扩展。",
+      "tags": [
+        "静态网站生成",
+        "Go",
+        "网站构建",
+        "开源框架"
+      ],
+      "generatedAt": 1798092221746,
+      "model": "deepseek-chat"
+    },
+    "mongodb/mongo": {
+      "purpose": "为需要自建或研究文档数据库的开发者提供 MongoDB 数据库源码。",
+      "detail": "这是 MongoDB 数据库的官方源码仓库，主语言为 C++。仓库用于构建和运行 MongoDB 服务端，适合需要部署自托管数据库、排查底层问题或参与数据库内核开发的开发者。",
+      "tags": [
+        "数据库",
+        "文档数据库",
+        "C++",
+        "MongoDB"
+      ],
+      "generatedAt": 1798092222806,
+      "model": "deepseek-chat"
+    },
+    "keycloak/keycloak": {
+      "purpose": "为现代应用和服务提供开源身份与访问管理，供需要统一认证授权的团队使用。",
+      "detail": "Keycloak 是开源的身份与访问管理项目，面向现代应用和服务提供认证与授权能力。项目以 Java 为主语言，可作为独立的身份管理服务部署，用于集中管理用户身份与访问控制。适合需要自建统一登录与权限体系的开发团队和运维人员。",
+      "tags": [
+        "身份认证",
+        "访问控制",
+        "单点登录",
+        "Java"
+      ],
+      "generatedAt": 1798092223841,
+      "model": "deepseek-chat"
+    },
+    "kalil0321/reverse-api-engineer": {
+      "purpose": "帮开发者把任意网站逆向成带类型的 API 客户端，供 AI 编程工具调用。",
+      "detail": "该项目用 Python 实现，可将网站逆向为类型化的 API 客户端。支持与 Claude Code、Codex、Cursor、OpenCode 等 AI 编程工具配合使用。适合需要从网页获取数据、又希望获得类型安全接口的开发者。",
+      "tags": [
+        "逆向工程",
+        "API客户端",
+        "Python",
+        "AI编程工具"
+      ],
+      "generatedAt": 1798092224876,
+      "model": "deepseek-chat"
+    },
+    "mrdoob/three.js": {
+      "purpose": "为网页开发者提供在浏览器中构建和渲染三维场景的 JavaScript 库。",
+      "detail": "three.js 是一个 JavaScript 3D 库，用于在网页中创建和渲染三维图形与交互场景。它提供场景、相机、渲染器、几何体、材质和光照等基础组件，并支持 WebGL 渲染。适合需要在浏览器中实现 3D 可视化、动画或交互效果的开发者使用。",
+      "tags": [
+        "JavaScript",
+        "3D",
+        "WebGL",
+        "图形渲染"
+      ],
+      "generatedAt": 1798092226408,
       "model": "deepseek-chat"
     }
   }
