@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798092226408,
+  "updatedAt": 1798107772253,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -3654,6 +3654,18 @@
         "图形渲染"
       ],
       "generatedAt": 1798092226408,
+      "model": "deepseek-chat"
+    },
+    "evanw/esbuild": {
+      "purpose": "为前端开发者提供极快的网页打包工具，缩短构建等待时间。",
+      "detail": "esbuild 是一个用 Go 编写的网页打包器，主打极高的构建速度。它支持 JavaScript、TypeScript、JSX 等常见前端资源的打包与转换，并提供命令行和 API 两种使用方式。适合需要频繁构建、对打包性能敏感的前端项目与工具链集成场景。",
+      "tags": [
+        "打包工具",
+        "前端构建",
+        "Go",
+        "高性能"
+      ],
+      "generatedAt": 1798107772252,
       "model": "deepseek-chat"
     }
   }
