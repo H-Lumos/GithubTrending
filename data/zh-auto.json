@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798178362618,
+  "updatedAt": 1798194686837,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -3750,6 +3750,66 @@
         "Shell"
       ],
       "generatedAt": 1798178362618,
+      "model": "deepseek-chat"
+    },
+    "ccch1mneyyy/dsh-Go": {
+      "purpose": "让开发者在手机上本机运行或远程遥控电脑上的 AI 编程 Agent。",
+      "detail": "dsh-Go 是一个 Dart 项目，把 DeepSeek Harness、Claude Code、Codex、Antigravity 等 Agent 装进口袋。支持在手机本机运行，也可以遥控自己的电脑。适合需要在移动场景下使用或远程操控编程 Agent 的开发者。",
+      "tags": [
+        "Dart",
+        "AI Agent",
+        "移动端",
+        "远程控制"
+      ],
+      "generatedAt": 1798194683420,
+      "model": "deepseek-chat"
+    },
+    "Gamer92000/echo-dot-assist": {
+      "purpose": "让 Echo 设备变成本地 Home Assistant 语音卫星，替代 Alexa 云端服务。",
+      "detail": "该项目用一个小型 C 守护进程替换 Alexa，通过 ESPHome 或 Wyoming 协议接入 Home Assistant，同时保留 Amazon 的麦克风处理和唤醒词引擎。支持 Music Assistant 多房间音乐、蓝牙音箱与蓝牙代理，整体不依赖云端。适合希望把现有 Echo Dot 3、Echo Dot 2、Echo 2 改造成本地语音助手的 Home Assistant 用户。",
+      "tags": [
+        "Home Assistant",
+        "语音助手",
+        "ESPHome",
+        "本地化"
+      ],
+      "generatedAt": 1798194684365,
+      "model": "deepseek-chat"
+    },
+    "ccch1mneyyy/dsh-TUI": {
+      "purpose": "为 DSH 用户提供高性能、低占用的终端界面插件，支持鼠标交互。",
+      "detail": "这是 DSH 官方推荐的 TUI 插件，用 TypeScript 编写，主打高性能与低资源占用。界面包含像素鲸鱼元素，并支持流畅的鼠标交互，可通过 npm 一键安装。适合希望在终端中获得轻量交互界面的 DSH 用户。",
+      "tags": [
+        "TUI",
+        "终端界面",
+        "TypeScript",
+        "插件"
+      ],
+      "generatedAt": 1798194685243,
+      "model": "deepseek-chat"
+    },
+    "armanlife/arman-vpn-client": {
+      "purpose": "给使用 Mozilla 账号的用户提供跨平台 Firefox VPN 客户端。",
+      "detail": "这是一个非官方的 Firefox VPN 客户端，支持 Android、Windows、macOS 和 Linux，使用 Mozilla 账号登录。项目以 Go 语言实现，适合希望在多个桌面与移动平台上使用 Firefox VPN 的用户。",
+      "tags": [
+        "VPN",
+        "Go",
+        "跨平台",
+        "Firefox"
+      ],
+      "generatedAt": 1798194686003,
+      "model": "deepseek-chat"
+    },
+    "0x0funky/agent-sprite-forge": {
+      "purpose": "为游戏开发者提供把文字需求转成 2D 游戏美术与可玩游戏的智能体技能。",
+      "detail": "该项目是一组 Python 实现的 Agent 技能，可将请求转化为角色、动作、地图等 2D 游戏素材，并支持生成可在浏览器中直接游玩的完整游戏。适合需要快速产出 2D 游戏美术原型或小型可玩游戏的开发者与创作者。",
+      "tags": [
+        "2D游戏",
+        "游戏美术",
+        "AI智能体",
+        "Python"
+      ],
+      "generatedAt": 1798194686837,
       "model": "deepseek-chat"
     }
   }
