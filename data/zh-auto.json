@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798107772253,
+  "updatedAt": 1798178362618,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -3666,6 +3666,90 @@
         "高性能"
       ],
       "generatedAt": 1798107772252,
+      "model": "deepseek-chat"
+    },
+    "google-gemini/demolab": {
+      "purpose": "给想复现 Gemini 模型演示的开发者提供技能、提示词与脚本。",
+      "detail": "仓库收录构建和复现 Gemini 模型演示所需的技能、提示词与脚本，主语言为 JavaScript。内容面向需要参考或复用演示实现方式的开发者，可作为搭建类似演示的起点。",
+      "tags": [
+        "Gemini",
+        "演示复现",
+        "提示词",
+        "JavaScript"
+      ],
+      "generatedAt": 1798178356309,
+      "model": "deepseek-chat"
+    },
+    "f/prompts.chat": {
+      "purpose": "为想分享、发现和收集提示词的人提供开源社区平台。",
+      "detail": "该项目原名 Awesome ChatGPT Prompts，用于分享、发现和收集社区贡献的提示词。它是免费开源项目，支持组织自行部署以获得完整隐私。适合希望管理内部提示词库的团队和个人用户。",
+      "tags": [
+        "提示词",
+        "开源",
+        "自托管",
+        "社区"
+      ],
+      "generatedAt": 1798178357433,
+      "model": "deepseek-chat"
+    },
+    "BerriAI/litellm": {
+      "purpose": "为开发者提供统一调用 100+ 大模型 API 的轻量 AI 网关。",
+      "detail": "LiteLLM 是 AI 网关与 Python SDK，可用 OpenAI 或原生格式调用 Bedrock、Azure、OpenAI、Anthropic、VertexAI、vLLM、Nvidia NIM 等 100+ LLM API。它提供成本追踪、护栏、负载均衡和日志记录，核心用 Rust 实现并配有 Python SDK。适合需要统一接入多家模型并管理调用成本与流量的开发团队。",
+      "tags": [
+        "AI 网关",
+        "LLM API",
+        "Python SDK",
+        "负载均衡"
+      ],
+      "generatedAt": 1798178358715,
+      "model": "deepseek-chat"
+    },
+    "anthropics/sandbox-runtime": {
+      "purpose": "为需要在操作系统层面限制任意进程文件与网络访问的开发者提供轻量沙箱。",
+      "detail": "该工具在 OS 层面强制实施文件系统和网络访问限制，无需依赖容器即可运行。它面向需要隔离不可信进程或控制程序权限的开发者与运维场景，特点是轻量、无需容器基础设施。",
+      "tags": [
+        "沙箱",
+        "进程隔离",
+        "文件系统限制",
+        "网络安全"
+      ],
+      "generatedAt": 1798178359520,
+      "model": "deepseek-chat"
+    },
+    "pydantic/monty": {
+      "purpose": "为运行 AI 生成代码的开发者提供安全的 Python 沙箱。",
+      "detail": "Monty 是用 Rust 编写的 Python 沙箱，面向需要执行 AI 生成代码的场景。它强调安全隔离，适合在不受信任代码执行环境中使用。",
+      "tags": [
+        "Python",
+        "沙箱",
+        "Rust",
+        "AI"
+      ],
+      "generatedAt": 1798178360644,
+      "model": "deepseek-chat"
+    },
+    "x119/OpenIHU": {
+      "purpose": "帮助沃尔沃车主通过 Python 控制车辆，实现远程操作。",
+      "detail": "这是一个用 Python 编写的沃尔沃车辆控制项目，目标是让车主接管车辆控制。仓库仅提供简短描述，未说明具体支持的功能与接口。适合希望自行开发沃尔沃车控功能的开发者参考。",
+      "tags": [
+        "Python",
+        "沃尔沃",
+        "车联网",
+        "车辆控制"
+      ],
+      "generatedAt": 1798178361543,
+      "model": "deepseek-chat"
+    },
+    "wondelai/skills": {
+      "purpose": "为 AI 代理提供 67 个技能，用知名书籍方法解决业务、设计与代码问题。",
+      "detail": "仓库收录 67 个 agent skills，其中 14 个是引导式项目，覆盖业务、设计和代码三类问题，方法来自知名书籍。技能面向 Claude、ChatGPT、Codex、Gemini、Grok、Cursor、Copilot 等 AI 代理使用。仓库以 Shell 为主语言，适合希望把书籍方法论落地到 AI 工作流的开发者和团队。",
+      "tags": [
+        "AI 代理",
+        "技能库",
+        "方法论",
+        "Shell"
+      ],
+      "generatedAt": 1798178362618,
       "model": "deepseek-chat"
     }
   }
