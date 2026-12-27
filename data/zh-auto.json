@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798194686837,
+  "updatedAt": 1798350287846,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -3810,6 +3810,88 @@
         "Python"
       ],
       "generatedAt": 1798194686837,
+      "model": "deepseek-chat"
+    },
+    "google/or-tools": {
+      "purpose": "为需要求解组合优化问题的开发者提供开源运筹学工具集。",
+      "detail": "这是 Google 开源的运筹学工具集，主语言为 C++，用于建模和求解组合优化问题。仓库描述仅说明其为 Google 的运筹学工具，未提供更多细节。适合从事路径规划、调度、资源分配等优化问题研究的开发者。",
+      "tags": [
+        "运筹学",
+        "组合优化",
+        "C++",
+        "开源工具"
+      ],
+      "generatedAt": 1798350282118,
+      "model": "deepseek-chat"
+    },
+    "anthropics/claude-code-action": {
+      "purpose": "为 GitHub PR 和 issue 提供 Claude Code 自动化助手，回答问题并实现代码改动。",
+      "detail": "这是一个通用 GitHub Action，可根据工作流上下文自动判断触发时机，响应 @claude 提及、issue 指派或显式提示的自动化任务。它支持代码问答、PR 审查、简单修复与重构，并能通过 GitHub API 和文件操作与评论、PR 审查集成。认证方式包括 Anthropic 直连 API、Amazon Bedrock、Google Vertex AI 和 Microsoft Foundry，适合希望在 GitHub 流程中引入 AI 辅助的开发团队。",
+      "tags": [
+        "GitHub Action",
+        "Claude Code",
+        "代码审查",
+        "自动化"
+      ],
+      "generatedAt": 1798350283240,
+      "model": "deepseek-chat"
+    },
+    "future-agi/future-agi": {
+      "purpose": "为构建 LLM 与 AI Agent 应用的团队提供评估、观测与改进平台。",
+      "detail": "这是一个开源端到端平台，覆盖追踪、评估、模拟、数据集、网关与护栏等环节，用于观测和改进 LLM 及 AI Agent 应用。支持自托管，采用 Apache 2.0 许可。适合需要系统化评估与监控 AI 应用的开发团队。",
+      "tags": [
+        "LLM评估",
+        "AI Agent",
+        "可观测性",
+        "自托管"
+      ],
+      "generatedAt": 1798350284121,
+      "model": "deepseek-chat"
+    },
+    "sergebulaev/linkedin-skills": {
+      "purpose": "给在终端写作的 LinkedIn 用户，用 Claude 技能生成拟人化帖子与评论。",
+      "detail": "仓库提供 12 个 Claude Code 与 Codex 技能，可在终端完成 LinkedIn 帖子撰写、评论创作、信息流分析和发布节奏规划。内容由 Creative Content Crafts 进行内容工程化设计，采用 MIT 许可。适合希望提升 LinkedIn 内容质量与发布效率的写作者和运营者。",
+      "tags": [
+        "LinkedIn",
+        "Claude",
+        "内容创作",
+        "Python"
+      ],
+      "generatedAt": 1798350285281,
+      "model": "deepseek-chat"
+    },
+    "RxinnotRstar/Rxinns-video-museum": {
+      "purpose": "给想集中浏览奇怪视频的用户，提供视频收录与展示入口。",
+      "detail": "这是一个用 JavaScript 编写的视频收录项目，官方描述为收录某些奇怪的视频。仓库未提供更多说明，具体功能与使用方式需进仓库查看。",
+      "tags": [
+        "JavaScript",
+        "视频",
+        "收录"
+      ],
+      "generatedAt": 1798350286127,
+      "model": "deepseek-chat"
+    },
+    "opendatalab/MinerU": {
+      "purpose": "为需要把复杂文档转为大模型可用格式的开发者提供转换工具。",
+      "detail": "MinerU 将 PDF、Office 等复杂文档转换为适合 LLM 使用的 Markdown 或 JSON，可用于 Agentic 工作流。项目以 Python 实现，面向需要为智能体或大模型准备文档数据的开发者。",
+      "tags": [
+        "文档转换",
+        "PDF",
+        "Markdown",
+        "LLM"
+      ],
+      "generatedAt": 1798350286966,
+      "model": "deepseek-chat"
+    },
+    "agegr/pi-web": {
+      "purpose": "为使用 pi 编码代理的开发者提供网页界面，方便在浏览器中操作代理。",
+      "detail": "这是一个用 TypeScript 编写的 Web UI，面向 pi coding agent 的使用者。它把代理的交互搬到浏览器中，便于在网页端发起和查看编码任务。仓库未提供更多功能说明，具体能力需进仓库查看。",
+      "tags": [
+        "Web UI",
+        "编码代理",
+        "TypeScript"
+      ],
+      "generatedAt": 1798350287846,
       "model": "deepseek-chat"
     }
   }
