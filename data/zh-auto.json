@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798439534972,
+  "updatedAt": 1798457356556,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -3964,6 +3964,18 @@
         "Python"
       ],
       "generatedAt": 1798439534972,
+      "model": "deepseek-chat"
+    },
+    "thisnick/agent-wechat": {
+      "purpose": "为桌面用户和 AI 代理提供开源微信客户端替代方案",
+      "detail": "这是一个用 Rust 编写的开源微信客户端，提供桌面端、命令行和 API 三种使用方式。它面向需要自动化或集成微信能力的开发者与 AI 代理（如 OpenClaw），可作为官方客户端的替代选择。",
+      "tags": [
+        "微信客户端",
+        "Rust",
+        "CLI",
+        "AI代理"
+      ],
+      "generatedAt": 1798457356556,
       "model": "deepseek-chat"
     }
   }
