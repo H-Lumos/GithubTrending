@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798350287846,
+  "updatedAt": 1798439534972,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -3892,6 +3892,78 @@
         "TypeScript"
       ],
       "generatedAt": 1798350287846,
+      "model": "deepseek-chat"
+    },
+    "openai/whisper": {
+      "purpose": "为开发者提供通用语音识别模型，解决多语言转写与翻译问题。",
+      "detail": "Whisper 是基于大规模弱监督训练的语音识别模型，支持多语言语音转写和语音翻译。项目提供 Python 实现与预训练模型，可处理带噪声、口音等真实场景音频。适合需要离线或自建语音识别能力的开发者与研究团队。",
+      "tags": [
+        "语音识别",
+        "语音转写",
+        "多语言",
+        "深度学习"
+      ],
+      "generatedAt": 1798439529515,
+      "model": "deepseek-chat"
+    },
+    "yushui2022/Moltskin-Browser": {
+      "purpose": "给需要多账号隔离与代理环境的用户和 AI 代理，提供反检测指纹浏览器。",
+      "detail": "基于修补版 Chromium 的开源反检测指纹浏览器，支持隔离的浏览器配置文件与代理配置。提供本地运行时，可供 Claude、GPT/Codex、Antigravity 及 MCP 等 AI 代理调用。适合需要多账号隔离、指纹伪装和自动化浏览器环境的开发者与代理使用者。",
+      "tags": [
+        "浏览器",
+        "反检测",
+        "AI代理",
+        "Chromium"
+      ],
+      "generatedAt": 1798439530748,
+      "model": "deepseek-chat"
+    },
+    "HeyPuter/everything": {
+      "purpose": "面向希望参与开源软件重建的开发者，提供从零重写各类软件的协作项目。",
+      "detail": "该项目以从零重建并开源世界上的软件为目标，主语言为 JavaScript。仓库目前仅给出这一总体方向，未提供更具体的模块、进度或使用说明。适合对开源软件重建、从零实现感兴趣并愿意参与贡献的开发者。",
+      "tags": [
+        "开源",
+        "软件重建",
+        "JavaScript",
+        "协作"
+      ],
+      "generatedAt": 1798439531978,
+      "model": "deepseek-chat"
+    },
+    "lusor-ai/lusor": {
+      "purpose": "为需要在云端大规模部署真机运行移动端智能体的开发者提供方案。",
+      "detail": "该项目用 TypeScript 实现，目标是把智能体带到移动端，支持在云端规模化部署真实的 iPhone 和 Android 设备。适合需要真机环境做移动端自动化或智能体测试的团队。",
+      "tags": [
+        "移动端智能体",
+        "真机云部署",
+        "TypeScript",
+        "自动化测试"
+      ],
+      "generatedAt": 1798439532963,
+      "model": "deepseek-chat"
+    },
+    "NVIDIA/warp": {
+      "purpose": "为仿真、机器人与机器学习开发者提供 GPU 加速的 Python 框架。",
+      "detail": "Warp 是一个 Python 框架，用于编写 GPU 加速的仿真、机器人和机器学习程序。它让开发者用 Python 描述计算，并利用 GPU 加速执行。适合需要高性能物理仿真或机器人计算的研发人员。",
+      "tags": [
+        "GPU加速",
+        "仿真",
+        "机器人",
+        "Python"
+      ],
+      "generatedAt": 1798439534089,
+      "model": "deepseek-chat"
+    },
+    "Wan-Video/Wan2.2": {
+      "purpose": "为视频生成研究者与开发者提供开源的大规模视频生成模型。",
+      "detail": "Wan2.2 是开源的大规模视频生成模型项目，主语言为 Python。仓库定位为开放且先进的视频生成模型，适合从事视频生成研究、模型训练与推理的开发者使用。",
+      "tags": [
+        "视频生成",
+        "生成模型",
+        "开源",
+        "Python"
+      ],
+      "generatedAt": 1798439534972,
       "model": "deepseek-chat"
     }
   }
