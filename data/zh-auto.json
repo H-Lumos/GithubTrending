@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798457356556,
+  "updatedAt": 1798541853324,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -3976,6 +3976,30 @@
         "AI代理"
       ],
       "generatedAt": 1798457356556,
+      "model": "deepseek-chat"
+    },
+    "shinyobjectz/raea": {
+      "purpose": "让开发者用 React 和 TypeScript 描述需求，在本地 GPU 渲染视频、动效、3D 与游戏。",
+      "detail": "这是一个渲染引擎，用户向 AI 说明要制作的内容，再以 React 和 TypeScript 编写视频、动态图形、3D 场景和游戏。底层使用 Rust 与 Bevy，支持 macOS、Linux 和 Windows，渲染在用户自己的 GPU 上完成。适合希望用声明式前端方式做图形与游戏开发、并依赖本地渲染的开发者。",
+      "tags": [
+        "渲染引擎",
+        "React",
+        "TypeScript",
+        "Bevy"
+      ],
+      "generatedAt": 1798541852554,
+      "model": "deepseek-chat"
+    },
+    "infiniflow/ragflow": {
+      "purpose": "为构建 RAG 应用的开发者提供检索增强生成引擎与上下文基础设施。",
+      "detail": "RAGFlow 是一个面向智能体的数据库，定位为检索增强生成引擎，并已发展为上下文基础设施。仓库主语言为 Go，适合需要搭建 RAG 应用或上下文管理能力的开发者参考使用。",
+      "tags": [
+        "RAG",
+        "检索增强生成",
+        "上下文基础设施",
+        "Go"
+      ],
+      "generatedAt": 1798541853324,
       "model": "deepseek-chat"
     }
   }
