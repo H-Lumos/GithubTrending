@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798541853324,
+  "updatedAt": 1798627494984,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -4000,6 +4000,42 @@
         "Go"
       ],
       "generatedAt": 1798541853324,
+      "model": "deepseek-chat"
+    },
+    "coreyhaines31/marketingskills": {
+      "purpose": "为 Claude Code 和 AI 代理提供营销技能，帮助完成转化优化、文案、SEO 与增长工程。",
+      "detail": "该仓库提供面向 Claude Code 和 AI 代理的营销技能集合，覆盖 CRO、文案写作、SEO、分析与增长工程等方向。适合希望借助 AI 代理执行营销任务的开发者、营销人员与增长团队使用。",
+      "tags": [
+        "AI代理",
+        "营销",
+        "SEO",
+        "增长工程"
+      ],
+      "generatedAt": 1798627493157,
+      "model": "deepseek-chat"
+    },
+    "physicsdolphin/nv-uefi-unlocker": {
+      "purpose": "为需要解锁 NVIDIA 显卡 UEFI 限制的用户提供通用工具",
+      "detail": "这是一个用 Rust 编写的 UEFI 预驱动阶段 NVIDIA GPU 解锁器，支持 SS、rebar、TPC 等解锁项。流程包括 SEC2 scrubber、FWSEC/WPR2、签名 Booter 以及通用的任意 PLM 攻击 falcgen-payload。适用于 Windows、Linux、Hackintosh 及其他可 EFI 启动系统，已在多数 RTX 20/30/40 与 GTX 16 系列上验证。",
+      "tags": [
+        "UEFI",
+        "NVIDIA",
+        "GPU解锁",
+        "Rust"
+      ],
+      "generatedAt": 1798627494008,
+      "model": "deepseek-chat"
+    },
+    "anhao/ai-pose-gallery-zh": {
+      "purpose": "为 AI 绘画创作者提供角色参考图库与 ComfyUI 插件，解决角色设定与姿势参考问题。",
+      "detail": "这是一个开源的角色参考工作台，内置 1000 张原创角色设定图，包含三视图与服装拆解，并提供姿势深度图、服装与肖像参考。支持接入 GPT Image、Gemini、Qwen、Doubao、PixAI 等模型，并可作为 ComfyUI 插件使用。界面提供中文、英文和泰文，适合需要稳定角色一致性与姿势参考的 AI 绘画用户。",
+      "tags": [
+        "AI绘画",
+        "角色参考",
+        "ComfyUI",
+        "TypeScript"
+      ],
+      "generatedAt": 1798627494984,
       "model": "deepseek-chat"
     }
   }
