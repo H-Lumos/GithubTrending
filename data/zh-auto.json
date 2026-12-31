@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798627494984,
+  "updatedAt": 1798714448757,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -4036,6 +4036,54 @@
         "TypeScript"
       ],
       "generatedAt": 1798627494984,
+      "model": "deepseek-chat"
+    },
+    "soxoj/maigret": {
+      "purpose": "给需要按用户名调查公开账号的人，汇总多站点资料。",
+      "detail": "Maigret 通过用户名在约 3 万个网站中检索公开账号，并生成人物档案。它用 Python 实现，适合做开源情报调查、账号归属核查或安全研究的人使用。",
+      "tags": [
+        "OSINT",
+        "用户名检索",
+        "Python",
+        "账号调查"
+      ],
+      "generatedAt": 1798714445979,
+      "model": "deepseek-chat"
+    },
+    "hatchet-dev/hatchet": {
+      "purpose": "面向需要可靠执行后台任务与长流程的开发者，提供编排引擎。",
+      "detail": "Hatchet 是一个用 Go 编写的编排引擎，用于运行后台任务、AI agent 和持久化工作流。它关注任务调度与工作流执行，适合需要处理异步任务和长时流程的后端团队。",
+      "tags": [
+        "工作流编排",
+        "后台任务",
+        "Go",
+        "AI Agent"
+      ],
+      "generatedAt": 1798714446894,
+      "model": "deepseek-chat"
+    },
+    "bytedance/deer-flow": {
+      "purpose": "为需要长时间自主执行研究、编码与创作任务的开发者提供开源智能体框架。",
+      "detail": "DeerFlow 是一个开源的长时程 SuperAgent 框架，可完成研究、编码和创作类任务。它通过沙箱、记忆、工具、技能、子智能体和消息网关等组件，处理耗时从数分钟到数小时的不同层级任务。适合希望构建或研究自主智能体系统的开发者与研究者。",
+      "tags": [
+        "智能体框架",
+        "长时程任务",
+        "开源",
+        "Python"
+      ],
+      "generatedAt": 1798714447888,
+      "model": "deepseek-chat"
+    },
+    "OpenBMB/MiniCPM-o": {
+      "purpose": "为开发者提供可看、可听、可说的多模态大模型，用于构建交互式 AI 应用。",
+      "detail": "MiniCPM-o 是一个多模态模型项目，支持视觉、语音输入与语音输出，并强调在思考与行动中完成交互。仓库以 Python 为主，面向希望集成多模态能力的开发者与研究团队。",
+      "tags": [
+        "多模态",
+        "语音交互",
+        "大模型",
+        "Python"
+      ],
+      "generatedAt": 1798714448757,
       "model": "deepseek-chat"
     }
   }
