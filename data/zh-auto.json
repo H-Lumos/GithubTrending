@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798786466640,
+  "updatedAt": 1798801404339,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -4096,6 +4096,54 @@
         "AI 技能"
       ],
       "generatedAt": 1798786466640,
+      "model": "deepseek-chat"
+    },
+    "t8y2/motty": {
+      "purpose": "给需要统一管理 SSH、SFTP、端口转发、远程桌面与 AI 助手的开发者用。",
+      "detail": "这是一个用 Go 编写的桌面应用，把 SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 集成在同一原生窗口中，基于 Viva 实现且不使用 webview。它也可以通过 Docker 在浏览器中运行。适合需要集中处理远程连接与运维任务的开发者。",
+      "tags": [
+        "Go",
+        "SSH",
+        "远程桌面",
+        "AI助手"
+      ],
+      "generatedAt": 1798801401912,
+      "model": "deepseek-chat"
+    },
+    "google/osv-scanner": {
+      "purpose": "面向开发者的漏洞扫描工具，基于 OSV 数据检测依赖中的已知漏洞。",
+      "detail": "用 Go 编写的漏洞扫描器，使用 osv.dev 提供的数据检查项目依赖中的已知漏洞。适合在开发或 CI 流程中扫描依赖清单，发现受影响的软件包。",
+      "tags": [
+        "漏洞扫描",
+        "Go",
+        "依赖安全",
+        "OSV"
+      ],
+      "generatedAt": 1798801402656,
+      "model": "deepseek-chat"
+    },
+    "huggingface/speech-to-speech": {
+      "purpose": "为开发者提供用开源模型搭建语音智能体的工具",
+      "detail": "该项目用开源模型构建语音智能体，覆盖语音输入到语音输出的处理流程。仓库以 Python 实现，适合需要自建语音对话系统的开发者参考与二次开发。",
+      "tags": [
+        "语音智能体",
+        "开源模型",
+        "Python",
+        "语音交互"
+      ],
+      "generatedAt": 1798801403587,
+      "model": "deepseek-chat"
+    },
+    "DavidHDev/react-bits": {
+      "purpose": "为前端开发者提供可定制动画 React 组件，快速搭建交互式网页。",
+      "detail": "这是一个开源 React 与 Next.js 组件库，包含动画、交互和可自定义的组件，用于构建网页产品与体验。组件面向人类开发者和 AI 代理，适合需要快速实现动效与交互界面的前端项目。",
+      "tags": [
+        "React",
+        "Next.js",
+        "动画组件",
+        "开源库"
+      ],
+      "generatedAt": 1798801404339,
       "model": "deepseek-chat"
     }
   }
