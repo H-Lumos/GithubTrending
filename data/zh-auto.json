@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798714448757,
+  "updatedAt": 1798786466640,
   "model": "deepseek-chat",
   "entries": {
     "Comfy-Org/ComfyUI": {
@@ -4084,6 +4084,18 @@
         "Python"
       ],
       "generatedAt": 1798714448757,
+      "model": "deepseek-chat"
+    },
+    "artemnovitckii/claude-animation-skills": {
+      "purpose": "为短视频创作者提供无需素材的动画生成技能，输入技能名和创意即可。",
+      "detail": "仓库包含十六个 Claude Code 技能，可生成 PS2、模拟人生、Roblox、Anthropic、Vox、低多边形、Minecraft、Kurzgesagt 等风格的动画。使用时只需输入技能名称和创意想法，无需准备实拍素材。适合需要快速制作短视频动画的内容创作者。",
+      "tags": [
+        "Claude Code",
+        "动画生成",
+        "短视频",
+        "AI 技能"
+      ],
+      "generatedAt": 1798786466640,
       "model": "deepseek-chat"
     }
   }
