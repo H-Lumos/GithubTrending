@@ -1,11 +1,11 @@
 /* 自动生成，勿手改：node scripts/snapshot.js */
 window.TRENDING = {
-  "generatedAt": 1798801398751,
-  "date": "2027-01-01",
+  "generatedAt": 1798870432251,
+  "date": "2027-01-02",
   "source": "official-snapshot",
   "historyDays": 45,
   "hasPrevDay": true,
-  "prevDate": "2026-12-31",
+  "prevDate": "2027-01-01",
   "languages": [
     {
       "name": "全部",
@@ -74,9 +74,9 @@ window.TRENDING = {
         "descEn": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 8349,
-        "forks": 582,
-        "hot": 1774,
+        "stars": 9972,
+        "forks": 661,
+        "hot": 1564,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/93106514?s=40&amp;v=4",
@@ -101,13 +101,14 @@ window.TRENDING = {
         "trend": [
           5030,
           6779,
-          8349
+          8349,
+          9972
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": 9,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 3,
+        "trendRealPoints": 4,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -120,9 +121,9 @@ window.TRENDING = {
         "descEn": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "stars": 364028,
-        "forks": 30793,
-        "hot": 1489,
+        "stars": 365157,
+        "forks": 30865,
+        "hot": 1051,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/28293365?s=40&amp;v=4",
@@ -154,13 +155,14 @@ window.TRENDING = {
           359965,
           361574,
           363014,
-          364028
+          364028,
+          365157
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 15,
+        "trendRealPoints": 16,
         "hasZh": true,
         "zhSource": "manual"
       },
@@ -173,9 +175,9 @@ window.TRENDING = {
         "descEn": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 227731,
-        "forks": 11886,
-        "hot": 1189,
+        "stars": 228588,
+        "forks": 11931,
+        "hot": 909,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/66118807?s=40&amp;v=4",
@@ -215,13 +217,14 @@ window.TRENDING = {
           216392,
           225710,
           226860,
-          227731
+          227731,
+          228588
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": 3,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 18,
+        "trendRealPoints": 19,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -234,9 +237,9 @@ window.TRENDING = {
         "descEn": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 6560,
-        "forks": 603,
-        "hot": 271,
+        "stars": 7068,
+        "forks": 640,
+        "hot": 124,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/77960507?s=40&amp;v=4",
@@ -259,13 +262,14 @@ window.TRENDING = {
           "AI助手"
         ],
         "trend": [
-          6560
+          6560,
+          7068
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": null,
-        "isNew": true,
-        "trendRealPoints": 1,
+        "rankChange": 0,
+        "isNew": false,
+        "trendRealPoints": 2,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -278,9 +282,9 @@ window.TRENDING = {
         "descEn": "Hundreds of models & providers. One command to find what runs on your hardware.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 42261,
-        "forks": 2801,
-        "hot": 37,
+        "stars": 42563,
+        "forks": 2816,
+        "hot": 45,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/1235925?s=40&amp;v=4",
@@ -305,13 +309,14 @@ window.TRENDING = {
         "trend": [
           40086,
           40667,
-          42261
+          42261,
+          42563
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": null,
-        "isNew": true,
-        "trendRealPoints": 3,
+        "rankChange": 0,
+        "isNew": false,
+        "trendRealPoints": 4,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -324,9 +329,9 @@ window.TRENDING = {
         "descEn": "See, listen, and speak while thinking and acting.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 28188,
-        "forks": 2218,
-        "hot": 213,
+        "stars": 28438,
+        "forks": 2235,
+        "hot": 362,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/28106858?s=40&amp;v=4",
@@ -350,13 +355,14 @@ window.TRENDING = {
         ],
         "trend": [
           27828,
-          28188
+          28188,
+          28438
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": 5,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 2,
+        "trendRealPoints": 3,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -369,9 +375,9 @@ window.TRENDING = {
         "descEn": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 56184,
-        "forks": 6628,
-        "hot": 207,
+        "stars": 56557,
+        "forks": 6660,
+        "hot": 444,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/178829317?s=40&amp;v=4",
@@ -397,13 +403,14 @@ window.TRENDING = {
           53239,
           53962,
           55731,
-          56184
+          56184,
+          56557
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": -4,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 4,
+        "trendRealPoints": 5,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -416,9 +423,9 @@ window.TRENDING = {
         "descEn": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 43247,
-        "forks": 3600,
-        "hot": 152,
+        "stars": 43933,
+        "forks": 3639,
+        "hot": 684,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/31013580?s=40&amp;v=4",
@@ -441,13 +448,14 @@ window.TRENDING = {
         ],
         "trend": [
           42565,
-          43247
+          43247,
+          43933
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": -3,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 2,
+        "trendRealPoints": 3,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -460,9 +468,9 @@ window.TRENDING = {
         "descEn": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 12367,
-        "forks": 966,
-        "hot": 358,
+        "stars": 12726,
+        "forks": 983,
+        "hot": 144,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/3151613?s=40&amp;v=4",
@@ -485,13 +493,14 @@ window.TRENDING = {
           "OSV"
         ],
         "trend": [
-          12367
+          12367,
+          12726
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": null,
-        "isNew": true,
-        "trendRealPoints": 1,
+        "rankChange": 0,
+        "isNew": false,
+        "trendRealPoints": 2,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -504,9 +513,9 @@ window.TRENDING = {
         "descEn": "Truly independent web browser",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 73386,
-        "forks": 3551,
-        "hot": 303,
+        "stars": 73699,
+        "forks": 3566,
+        "hot": 161,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/5954907?s=40&amp;v=4",
@@ -546,13 +555,14 @@ window.TRENDING = {
           72399,
           72532,
           72641,
-          73386
+          73386,
+          73699
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": null,
-        "isNew": true,
-        "trendRealPoints": 18,
+        "rankChange": 0,
+        "isNew": false,
+        "trendRealPoints": 19,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -565,9 +575,9 @@ window.TRENDING = {
         "descEn": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 86327,
-        "forks": 8111,
-        "hot": 336,
+        "stars": 86682,
+        "forks": 8138,
+        "hot": 200,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/23090290?s=40&amp;v=4",
@@ -608,13 +618,14 @@ window.TRENDING = {
           85679,
           85811,
           86131,
-          86327
+          86327,
+          86682
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": null,
-        "isNew": true,
-        "trendRealPoints": 19,
+        "rankChange": 0,
+        "isNew": false,
+        "trendRealPoints": 20,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -627,9 +638,9 @@ window.TRENDING = {
         "descEn": "Build voice agents with open-source models",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 14435,
-        "forks": 1790,
-        "hot": 258,
+        "stars": 14871,
+        "forks": 1820,
+        "hot": 195,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/9143109?s=40&amp;v=4",
@@ -652,13 +663,14 @@ window.TRENDING = {
           "语音交互"
         ],
         "trend": [
-          14435
+          14435,
+          14871
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": null,
-        "isNew": true,
-        "trendRealPoints": 1,
+        "rankChange": 0,
+        "isNew": false,
+        "trendRealPoints": 2,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -671,9 +683,9 @@ window.TRENDING = {
         "descEn": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 8886,
-        "forks": 605,
-        "hot": 35,
+        "stars": 9215,
+        "forks": 626,
+        "hot": 309,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/in/29110?s=40&amp;v=4",
@@ -697,13 +709,14 @@ window.TRENDING = {
         ],
         "trend": [
           8578,
-          8886
+          8886,
+          9215
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": -5,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 2,
+        "trendRealPoints": 3,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -716,9 +729,9 @@ window.TRENDING = {
         "descEn": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 5389,
-        "forks": 487,
-        "hot": 153,
+        "stars": 6031,
+        "forks": 528,
+        "hot": 177,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/32655573?s=40&amp;v=4",
@@ -743,13 +756,14 @@ window.TRENDING = {
         "trend": [
           3447,
           3998,
-          5389
+          5389,
+          6031
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": null,
-        "isNew": true,
-        "trendRealPoints": 3,
+        "rankChange": 0,
+        "isNew": false,
+        "trendRealPoints": 4,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -762,9 +776,9 @@ window.TRENDING = {
         "descEn": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 56082,
-        "forks": 2930,
-        "hot": 374,
+        "stars": 56905,
+        "forks": 2968,
+        "hot": 397,
         "hotUnit": "今日新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/48634587?s=40&amp;v=4",
@@ -787,13 +801,14 @@ window.TRENDING = {
           "开源库"
         ],
         "trend": [
-          56082
+          56082,
+          56905
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": null,
-        "isNew": true,
-        "trendRealPoints": 1,
+        "rankChange": 0,
+        "isNew": false,
+        "trendRealPoints": 2,
         "hasZh": true,
         "zhSource": "auto"
       }
@@ -805,12 +820,12 @@ window.TRENDING = {
         "repo": "agent-sprite-forge",
         "fullName": "0x0funky/agent-sprite-forge",
         "url": "https://github.com/0x0funky/agent-sprite-forge",
-        "descEn": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "descEn": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 16345,
-        "forks": 1327,
-        "hot": 8531,
+        "stars": 16824,
+        "forks": 1359,
+        "hot": 9273,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/148287731?s=40&amp;v=4",
@@ -840,13 +855,14 @@ window.TRENDING = {
           11909,
           14185,
           15434,
-          16345
+          16345,
+          16824
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": 1,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 8,
+        "trendRealPoints": 9,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -859,15 +875,15 @@ window.TRENDING = {
         "descEn": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 25110,
-        "forks": 3219,
-        "hot": 8402,
+        "stars": 25340,
+        "forks": 3244,
+        "hot": 7767,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/72613958?s=40&amp;v=4",
           "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
-          "https://avatars.githubusercontent.com/u/47457359?s=40&amp;v=4",
           "https://avatars.githubusercontent.com/u/224833376?s=40&amp;v=4",
+          "https://avatars.githubusercontent.com/u/47457359?s=40&amp;v=4",
           "https://avatars.githubusercontent.com/u/294200613?s=40&amp;v=4"
         ],
         "topics": [],
@@ -890,13 +906,14 @@ window.TRENDING = {
           23228,
           24333,
           24783,
-          25110
+          25110,
+          25340
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": -1,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 7,
+        "trendRealPoints": 8,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -909,9 +926,9 @@ window.TRENDING = {
         "descEn": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 90858,
-        "forks": 7297,
-        "hot": 4706,
+        "stars": 91075,
+        "forks": 7313,
+        "hot": 5320,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/11393164?s=40&amp;v=4",
@@ -939,13 +956,14 @@ window.TRENDING = {
           88864,
           89233,
           90175,
-          90858
+          90858,
+          91075
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": 1,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 6,
+        "trendRealPoints": 7,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -958,9 +976,9 @@ window.TRENDING = {
         "descEn": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 17716,
-        "forks": 1633,
-        "hot": 7424,
+        "stars": 18563,
+        "forks": 1702,
+        "hot": 7012,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/92564081?s=40&amp;v=4",
@@ -991,13 +1009,14 @@ window.TRENDING = {
           15030,
           15681,
           16579,
-          17716
+          17716,
+          18563
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": -1,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 9,
+        "trendRealPoints": 10,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1010,9 +1029,9 @@ window.TRENDING = {
         "descEn": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 33495,
-        "forks": 5924,
-        "hot": 9499,
+        "stars": 34464,
+        "forks": 6098,
+        "hot": 9949,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/31537001?s=40&amp;v=4",
@@ -1057,13 +1076,14 @@ window.TRENDING = {
           29167,
           31181,
           32690,
-          33495
+          33495,
+          34464
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": 1,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 23,
+        "trendRealPoints": 24,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1076,9 +1096,9 @@ window.TRENDING = {
         "descEn": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 131946,
-        "forks": 11845,
-        "hot": 8475,
+        "stars": 132320,
+        "forks": 11882,
+        "hot": 8655,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/73925474?s=40&amp;v=4",
@@ -1105,13 +1125,14 @@ window.TRENDING = {
           129481,
           130946,
           131547,
-          131946
+          131946,
+          132320
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": -1,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 5,
+        "trendRealPoints": 6,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1124,9 +1145,9 @@ window.TRENDING = {
         "descEn": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 13859,
-        "forks": 3473,
-        "hot": 2643,
+        "stars": 14054,
+        "forks": 3509,
+        "hot": 2851,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/9844218?s=40&amp;v=4",
@@ -1151,13 +1172,14 @@ window.TRENDING = {
         "trend": [
           13224,
           13569,
-          13859
+          13859,
+          14054
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": 1,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 3,
+        "trendRealPoints": 4,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1170,9 +1192,9 @@ window.TRENDING = {
         "descEn": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 177623,
-        "forks": 18333,
-        "hot": 8164,
+        "stars": 178105,
+        "forks": 18384,
+        "hot": 6816,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
@@ -1205,13 +1227,14 @@ window.TRENDING = {
           175323,
           176195,
           177010,
-          177623
+          177623,
+          178105
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": -1,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 11,
+        "trendRealPoints": 12,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1224,9 +1247,9 @@ window.TRENDING = {
         "descEn": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 10026,
-        "forks": 711,
-        "hot": 2488,
+        "stars": 10396,
+        "forks": 737,
+        "hot": 3557,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/198368214?s=40&amp;v=4",
@@ -1251,13 +1274,14 @@ window.TRENDING = {
         "trend": [
           7010,
           8912,
-          10026
+          10026,
+          10396
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": 1,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 3,
+        "trendRealPoints": 4,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1270,9 +1294,9 @@ window.TRENDING = {
         "descEn": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 9852,
-        "forks": 1243,
-        "hot": 2947,
+        "stars": 9999,
+        "forks": 1249,
+        "hot": 3072,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
@@ -1299,13 +1323,14 @@ window.TRENDING = {
           9283,
           9504,
           9685,
-          9852
+          9852,
+          9999
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": -1,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 6,
+        "trendRealPoints": 7,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1318,9 +1343,9 @@ window.TRENDING = {
         "descEn": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 47173,
-        "forks": 5327,
-        "hot": 2554,
+        "stars": 47313,
+        "forks": 5339,
+        "hot": 2621,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/63361337?s=40&amp;v=4",
@@ -1344,13 +1369,14 @@ window.TRENDING = {
         ],
         "trend": [
           46301,
-          47173
+          47173,
+          47313
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": null,
-        "isNew": true,
-        "trendRealPoints": 2,
+        "rankChange": 0,
+        "isNew": false,
+        "trendRealPoints": 3,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1363,9 +1389,9 @@ window.TRENDING = {
         "descEn": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 88484,
-        "forks": 12676,
-        "hot": 1368,
+        "stars": 88667,
+        "forks": 12710,
+        "hot": 1784,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/219644?s=40&amp;v=4",
@@ -1389,13 +1415,14 @@ window.TRENDING = {
         ],
         "trend": [
           87985,
-          88484
+          88484,
+          88667
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": null,
-        "isNew": true,
-        "trendRealPoints": 2,
+        "rankChange": 0,
+        "isNew": false,
+        "trendRealPoints": 3,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1408,9 +1435,9 @@ window.TRENDING = {
         "descEn": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
         "language": "C",
         "languageColor": "#555555",
-        "stars": 4866,
-        "forks": 433,
-        "hot": 1532,
+        "stars": 4968,
+        "forks": 441,
+        "hot": 1356,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/42619277?s=40&amp;v=4",
@@ -1439,13 +1466,14 @@ window.TRENDING = {
           4461,
           4600,
           4759,
-          4866
+          4866,
+          4968
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": -2,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 7,
+        "trendRealPoints": 8,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1458,9 +1486,9 @@ window.TRENDING = {
         "descEn": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 9027,
-        "forks": 891,
-        "hot": 1529,
+        "stars": 9107,
+        "forks": 903,
+        "hot": 1550,
         "hotUnit": "本周新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/97630937?s=40&amp;v=4",
@@ -1484,13 +1512,14 @@ window.TRENDING = {
         ],
         "trend": [
           8405,
-          9027
+          9027,
+          9107
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": null,
-        "isNew": true,
-        "trendRealPoints": 2,
+        "rankChange": 0,
+        "isNew": false,
+        "trendRealPoints": 3,
         "hasZh": true,
         "zhSource": "auto"
       }
@@ -1505,9 +1534,9 @@ window.TRENDING = {
         "descEn": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 33495,
-        "forks": 5924,
-        "hot": 26025,
+        "stars": 34464,
+        "forks": 6098,
+        "hot": 26819,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/31537001?s=40&amp;v=4",
@@ -1552,13 +1581,14 @@ window.TRENDING = {
           29167,
           31181,
           32690,
-          33495
+          33495,
+          34464
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 23,
+        "trendRealPoints": 24,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1571,9 +1601,9 @@ window.TRENDING = {
         "descEn": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 17129,
-        "forks": 1112,
-        "hot": 15206,
+        "stars": 17425,
+        "forks": 1129,
+        "hot": 15627,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
@@ -1608,13 +1638,14 @@ window.TRENDING = {
           15512,
           16071,
           16650,
-          17129
+          17129,
+          17425
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": 1,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 14,
+        "trendRealPoints": 15,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1627,9 +1658,9 @@ window.TRENDING = {
         "descEn": "Local inference engine optimized for NVIDIA Blackwell",
         "language": "C++",
         "languageColor": "#f34b7d",
-        "stars": 11525,
-        "forks": 2032,
-        "hot": 8937,
+        "stars": 11701,
+        "forks": 2082,
+        "hot": 9088,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/778141?s=40&amp;v=4",
@@ -1673,13 +1704,14 @@ window.TRENDING = {
           10885,
           11108,
           11327,
-          11525
+          11525,
+          11701
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": -1,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 22,
+        "trendRealPoints": 23,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1689,12 +1721,12 @@ window.TRENDING = {
         "repo": "agent-sprite-forge",
         "fullName": "0x0funky/agent-sprite-forge",
         "url": "https://github.com/0x0funky/agent-sprite-forge",
-        "descEn": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "descEn": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 16345,
-        "forks": 1327,
-        "hot": 9413,
+        "stars": 16824,
+        "forks": 1359,
+        "hot": 10223,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/148287731?s=40&amp;v=4",
@@ -1724,13 +1756,14 @@ window.TRENDING = {
           11909,
           14185,
           15434,
-          16345
+          16345,
+          16824
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 8,
+        "trendRealPoints": 9,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1743,9 +1776,9 @@ window.TRENDING = {
         "descEn": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 28363,
-        "forks": 2657,
-        "hot": 9119,
+        "stars": 28481,
+        "forks": 2666,
+        "hot": 9245,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/45992437?s=40&amp;v=4",
@@ -1787,13 +1820,14 @@ window.TRENDING = {
           27808,
           27999,
           28216,
-          28363
+          28363,
+          28481
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 20,
+        "trendRealPoints": 21,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1806,16 +1840,16 @@ window.TRENDING = {
         "descEn": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 228997,
-        "forks": 15000,
-        "hot": 82420,
+        "stars": 230308,
+        "forks": 15093,
+        "hot": 81861,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/4138956?s=40&amp;v=4",
           "https://avatars.githubusercontent.com/u/79079362?s=40&amp;v=4",
           "https://avatars.githubusercontent.com/u/6427696?s=40&amp;v=4",
-          "https://avatars.githubusercontent.com/u/97001695?s=40&amp;v=4",
-          "https://avatars.githubusercontent.com/u/73622457?s=40&amp;v=4"
+          "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
+          "https://avatars.githubusercontent.com/u/97001695?s=40&amp;v=4"
         ],
         "topics": [],
         "license": "",
@@ -1853,13 +1887,14 @@ window.TRENDING = {
           221736,
           224685,
           227422,
-          228997
+          228997,
+          230308
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": 2,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 28,
+        "trendRealPoints": 29,
         "hasZh": true,
         "zhSource": "manual"
       },
@@ -1869,12 +1904,12 @@ window.TRENDING = {
         "repo": "ARTEX",
         "fullName": "BaaRai/ARTEX",
         "url": "https://github.com/BaaRai/ARTEX",
-        "descEn": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "descEn": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 61316,
-        "forks": 22133,
-        "hot": 34539,
+        "stars": 62042,
+        "forks": 22419,
+        "hot": 34058,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/130491490?s=40&amp;v=4",
@@ -1919,13 +1954,14 @@ window.TRENDING = {
           57187,
           58934,
           60385,
-          61316
+          61316,
+          62042
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 23,
+        "trendRealPoints": 24,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1938,15 +1974,15 @@ window.TRENDING = {
         "descEn": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 25110,
-        "forks": 3219,
-        "hot": 9553,
+        "stars": 25340,
+        "forks": 3244,
+        "hot": 9857,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/72613958?s=40&amp;v=4",
           "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
-          "https://avatars.githubusercontent.com/u/47457359?s=40&amp;v=4",
           "https://avatars.githubusercontent.com/u/224833376?s=40&amp;v=4",
+          "https://avatars.githubusercontent.com/u/47457359?s=40&amp;v=4",
           "https://avatars.githubusercontent.com/u/294200613?s=40&amp;v=4"
         ],
         "topics": [],
@@ -1969,13 +2005,14 @@ window.TRENDING = {
           23228,
           24333,
           24783,
-          25110
+          25110,
+          25340
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": 1,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 7,
+        "trendRealPoints": 8,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -1988,9 +2025,9 @@ window.TRENDING = {
         "descEn": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 12353,
-        "forks": 761,
-        "hot": 8854,
+        "stars": 12525,
+        "forks": 767,
+        "hot": 8586,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/32632186?s=40&amp;v=4",
@@ -2018,13 +2055,14 @@ window.TRENDING = {
           11766,
           11992,
           12198,
-          12353
+          12353,
+          12525
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": -3,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 7,
+        "trendRealPoints": 8,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2037,9 +2075,9 @@ window.TRENDING = {
         "descEn": "OpenAI Plugins",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 13783,
-        "forks": 1592,
-        "hot": 5392,
+        "stars": 13844,
+        "forks": 1598,
+        "hot": 5453,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/239646192?s=40&amp;v=4",
@@ -2079,13 +2117,14 @@ window.TRENDING = {
           13510,
           13617,
           13696,
-          13783
+          13783,
+          13844
         ],
         "trendEstimated": true,
         "prevRank": null,
         "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 18,
+        "trendRealPoints": 19,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2098,9 +2137,9 @@ window.TRENDING = {
         "descEn": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 4868,
-        "forks": 764,
-        "hot": 3224,
+        "stars": 5091,
+        "forks": 784,
+        "hot": 3323,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
@@ -2123,13 +2162,14 @@ window.TRENDING = {
           "AI 技能"
         ],
         "trend": [
-          4868
+          4868,
+          5091
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": null,
-        "isNew": true,
-        "trendRealPoints": 1,
+        "rankChange": 0,
+        "isNew": false,
+        "trendRealPoints": 2,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2142,9 +2182,9 @@ window.TRENDING = {
         "descEn": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 17716,
-        "forks": 1633,
-        "hot": 12054,
+        "stars": 18563,
+        "forks": 1702,
+        "hot": 13093,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/92564081?s=40&amp;v=4",
@@ -2175,13 +2215,14 @@ window.TRENDING = {
           15030,
           15681,
           16579,
-          17716
+          17716,
+          18563
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": -1,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 9,
+        "trendRealPoints": 10,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2194,9 +2235,9 @@ window.TRENDING = {
         "descEn": "Skills for the Gemini API, SDK and model/agent interactions",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 8922,
-        "forks": 862,
-        "hot": 3932,
+        "stars": 8999,
+        "forks": 868,
+        "hot": 3993,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/32632186?s=40&amp;v=4",
@@ -2233,13 +2274,14 @@ window.TRENDING = {
           8610,
           8712,
           8825,
-          8922
+          8922,
+          8999
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": -1,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 15,
+        "trendRealPoints": 16,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2252,9 +2294,9 @@ window.TRENDING = {
         "descEn": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 15516,
-        "forks": 1128,
-        "hot": 5549,
+        "stars": 15592,
+        "forks": 1135,
+        "hot": 5578,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/61503739?s=40&amp;v=4",
@@ -2288,13 +2330,14 @@ window.TRENDING = {
           14755,
           15034,
           15254,
-          15516
+          15516,
+          15592
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": null,
-        "isNew": true,
-        "trendRealPoints": 12,
+        "rankChange": 0,
+        "isNew": false,
+        "trendRealPoints": 13,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2307,9 +2350,9 @@ window.TRENDING = {
         "descEn": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
         "language": "Dart",
         "languageColor": "#00B4AB",
-        "stars": 88020,
-        "forks": 3620,
-        "hot": 54433,
+        "stars": 89091,
+        "forks": 3643,
+        "hot": 54919,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/268149062?s=40&amp;v=4",
@@ -2338,13 +2381,14 @@ window.TRENDING = {
           84088,
           85403,
           86722,
-          88020
+          88020,
+          89091
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": -1,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 8,
+        "trendRealPoints": 9,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2357,9 +2401,9 @@ window.TRENDING = {
         "descEn": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 34130,
-        "forks": 3635,
-        "hot": 13327,
+        "stars": 34546,
+        "forks": 3680,
+        "hot": 13642,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4",
@@ -2377,7 +2421,6 @@ window.TRENDING = {
         "detail": "定义了 Cursor 编辑器的插件接口规范，并给出官方示例插件，适合想给 Cursor 写扩展的人。",
         "tags": [],
         "trend": [
-          21119,
           21425,
           21772,
           22015,
@@ -2406,7 +2449,8 @@ window.TRENDING = {
           28912,
           31478,
           33594,
-          34130
+          34130,
+          34546
         ],
         "trendEstimated": false,
         "prevRank": null,
@@ -2425,9 +2469,9 @@ window.TRENDING = {
         "descEn": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "language": "Unknown",
         "languageColor": "#8b949e",
-        "stars": 150080,
-        "forks": 15854,
-        "hot": 20367,
+        "stars": 150459,
+        "forks": 15881,
+        "hot": 20557,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/18739364?s=40&amp;v=4",
@@ -2476,13 +2520,14 @@ window.TRENDING = {
           148344,
           149102,
           149602,
-          150080
+          150080,
+          150459
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": -4,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 27,
+        "trendRealPoints": 28,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2495,9 +2540,9 @@ window.TRENDING = {
         "descEn": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "stars": 5010,
-        "forks": 449,
-        "hot": 2060,
+        "stars": 5132,
+        "forks": 455,
+        "hot": 2209,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/8319586?s=40&amp;v=4",
@@ -2527,13 +2572,14 @@ window.TRENDING = {
           4569,
           4714,
           4863,
-          5010
+          5010,
+          5132
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": -1,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 8,
+        "trendRealPoints": 9,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2546,9 +2592,9 @@ window.TRENDING = {
         "descEn": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 45504,
-        "forks": 2994,
-        "hot": 11107,
+        "stars": 45668,
+        "forks": 3005,
+        "hot": 11168,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/6067714?s=40&amp;v=4",
@@ -2589,13 +2635,14 @@ window.TRENDING = {
           45116,
           45273,
           45407,
-          45504
+          45504,
+          45668
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": -4,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 24,
+        "trendRealPoints": 25,
         "hasZh": true,
         "zhSource": "manual"
       },
@@ -2608,9 +2655,9 @@ window.TRENDING = {
         "descEn": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 14891,
-        "forks": 1503,
-        "hot": 6148,
+        "stars": 15031,
+        "forks": 1518,
+        "hot": 6186,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/1065452?s=40&amp;v=4",
@@ -2646,13 +2693,14 @@ window.TRENDING = {
           14558,
           14676,
           14792,
-          14891
+          14891,
+          15031
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": -2,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 16,
+        "trendRealPoints": 17,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2665,9 +2713,9 @@ window.TRENDING = {
         "descEn": "from vibe coding to agentic engineering - practice makes claude perfect",
         "language": "HTML",
         "languageColor": "#e34c26",
-        "stars": 77442,
-        "forks": 7430,
-        "hot": 8042,
+        "stars": 77606,
+        "forks": 7437,
+        "hot": 8161,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4",
@@ -2706,13 +2754,14 @@ window.TRENDING = {
           76807,
           77008,
           77275,
-          77442
+          77442,
+          77606
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": -1,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 17,
+        "trendRealPoints": 18,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2725,9 +2774,9 @@ window.TRENDING = {
         "descEn": "The Open Standard for Generative UI",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 29284,
-        "forks": 1887,
-        "hot": 13544,
+        "stars": 29486,
+        "forks": 1903,
+        "hot": 13793,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/55152006?s=40&amp;v=4",
@@ -2768,13 +2817,14 @@ window.TRENDING = {
           28292,
           28618,
           28966,
-          29284
+          29284,
+          29486
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": -3,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 19,
+        "trendRealPoints": 20,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2787,9 +2837,9 @@ window.TRENDING = {
         "descEn": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 86327,
-        "forks": 8111,
-        "hot": 5869,
+        "stars": 86682,
+        "forks": 8138,
+        "hot": 6034,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/23090290?s=40&amp;v=4",
@@ -2830,13 +2880,14 @@ window.TRENDING = {
           85679,
           85811,
           86131,
-          86327
+          86327,
+          86682
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": -2,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 19,
+        "trendRealPoints": 20,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2849,9 +2900,9 @@ window.TRENDING = {
         "descEn": "Wan: Open and Advanced Large-Scale Video Generative Models",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 21858,
-        "forks": 3122,
-        "hot": 2760,
+        "stars": 21962,
+        "forks": 3142,
+        "hot": 2867,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/199940953?s=40&amp;v=4",
@@ -2878,13 +2929,14 @@ window.TRENDING = {
           21380,
           21538,
           21718,
-          21858
+          21858,
+          21962
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": -2,
+        "rankChange": 0,
         "isNew": false,
-        "trendRealPoints": 5,
+        "trendRealPoints": 6,
         "hasZh": true,
         "zhSource": "auto"
       },
@@ -2894,12 +2946,12 @@ window.TRENDING = {
         "repo": "agentic-awesome-skills",
         "fullName": "sickn33/agentic-awesome-skills",
         "url": "https://github.com/sickn33/agentic-awesome-skills",
-        "descEn": "4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "descEn": "4,098+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 56208,
-        "forks": 8068,
-        "hot": 5710,
+        "stars": 56272,
+        "forks": 8079,
+        "hot": 5753,
         "hotUnit": "本月新增",
         "avatars": [
           "https://avatars.githubusercontent.com/u/184072420?s=40&amp;v=4",
@@ -2932,18 +2984,19 @@ window.TRENDING = {
           55286,
           55611,
           55951,
-          56208
+          56208,
+          56272
         ],
         "trendEstimated": true,
         "prevRank": null,
-        "rankChange": null,
-        "isNew": true,
-        "trendRealPoints": 11,
+        "rankChange": 0,
+        "isNew": false,
+        "trendRealPoints": 12,
         "hasZh": true,
         "zhSource": "auto"
       }
     ]
   },
-  "zhMissing": 4,
-  "zhAi": 4
+  "zhMissing": 0,
+  "zhAi": 0
 };
